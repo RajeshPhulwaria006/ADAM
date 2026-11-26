@@ -16,7 +16,7 @@ The goal is not simply to use a pretrained model or an API, but to progressively
 - [Vision](#-vision)
 - [Project Objectives](#-project-objectives)
 - [System Architecture](#-system-architecture)
-- [Current Project Structure](#-project-structure)
+- [Current Project Structure](#project-structure)
 - [Implementation Pipeline](#-implementation-pipeline)
 - [Technology Stack](#-technology-stack)
 - [Getting Started](#-getting-started)
@@ -89,45 +89,47 @@ flowchart TD
 ## Project Structure
 
 ```text
-ADAM/
-├── src/
-│   ├── adam/
+├── src
+│   ├── adam
 │   │   ├── __init__.py
-│   │   ├── tokenizer.py
-│   │   └── dataset.py
-│   │
-│   └── data/
-│       ├── raw_data/
-│       │   └── tinyshakespeare.txt
-│       └── processed/
-│           ├── metadata.json
-│           ├── train.bin
-│           ├── val.bin
-│           └── vocab.json
-│
-├── tests/
+│   │   ├── batching.py
+│   │   ├── bigram.py
+│   │   ├── dataset.py
+│   │   └── tokenizer.py
+│   ├── checkpoints/
+│   └── data
+│       ├── processed
+│       └── raw_data
+│           └── tinyshakespeare.txt
+├── tests
+│   ├── test_stage2.py
 │   └── test_tokenizer.py
-├── main.py
-├── pyproject.toml
-├── uv.lock
 ├── .gitignore
-└── README.md
+├── README.md
+├── pyproject.toml
+├── stage1_demo.py
+├── stage2_demo.py
+└── uv.lock
 ```
 
 ### Component responsibilities
 
 | Component | Responsibility |
 |---|---|
-| `tokenizer.py` | Vocabulary and text/token-ID conversion |
-| `dataset.py` | Dataset preparation and data-loading utilities |
-| `raw_data/` | Original text corpus |
-| `processed/` | Encoded training and validation data, vocabulary, and metadata |
-| `test_tokenizer.py` | Tokenizer correctness tests |
-| `main.py` | Project entry point and orchestration |
-| `pyproject.toml` | Dependencies and Python project configuration |
-| `uv.lock` | Locked dependency versions for reproducible environments |
+| `tokenizer.py` | Builds the vocabulary and converts text to token IDs and back. |
+| `dataset.py` | Prepares the dataset, creates the train/validation split, and saves encoded data and metadata. |
+| `batching.py` | Loads encoded token IDs and creates input-target batches for next-token prediction. |
+| `bigram.py` | Implements the baseline neural bigram language model and calculates prediction loss. |
+| `raw_data/` | Stores the original text corpus used for training. |
+| `processed/` | Stores encoded training and validation data, vocabulary, and metadata. |
+| `test_tokenizer.py` | Tests tokenizer correctness and text/token-ID conversion. |
+| `test_stage2.py` | Tests batch creation, target shifting, data loading, loss calculation, and gradient validity. |
+| `main.py` | Project entry point for the current tokenizer demonstration and basic orchestration. |
+| `stage2_demo.py` | Runs the Stage 2 training pipeline, including batch creation, bigram model training, and validation-loss calculation. |
+| `pyproject.toml` | Defines project metadata, dependencies, Python requirements, and build configuration. |
+| `uv.lock` | Locks dependency versions to support reproducible environments. |
 
-The structure will evolve as model, training, evaluation, and generation modules are introduced.
+The structure will evolve as ADAM introduces Transformer architecture, dedicated training and evaluation modules, and text generation capabilities.
 
 ## Implementation Pipeline
 
