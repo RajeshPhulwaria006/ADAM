@@ -2,7 +2,7 @@
 
 A from-scratch GPT-style language-model research project using PyTorch.
 
-## Day 1: Environment, data and tokenizer
+## Stage 1: Environment, data and tokenizer
 
 ### Requirements
 - Python 3.12
