@@ -11,4 +11,5 @@ data/processed/*
 
 checkpoints/*
 !checkpoints/.gitkeep
+temp.py
 EOF
