@@ -3,11 +3,16 @@
 
 **Building a GPT-style language model from the ground up using PyTorch, tokenization, and a transparent training pipeline.**
 
-ADAM-GPT is an educational and research-oriented project focused on understanding how language models work internally — from raw text processing and tokenization to dataset preparation, neural network architecture, training, and text generation.
+---
 
-The goal is not simply to use a pretrained model or an API, but to progressively implement the core components of a GPT-style model and understand the mathematical and engineering decisions behind them.
+**ADAM-GPT** is a from-scratch, PyTorch-based GPT-style language model for exploring Transformer architecture and autoregressive text generation.
 
-> **Project status:** Foundation and data-pipeline stage. Tokenization, dataset preparation, and initial testing are being developed before implementing the Transformer architecture.
+- **Architecture:** Decoder-only Transformer with causal multi-head self-attention, positional embeddings, feed-forward networks, residual connections, and LayerNorm.
+- **Model Parameters:** 1.134M parameters · 2 Transformer layers · 4 attention heads · 64 embedding dimensions.
+- **Training Configuration:** Tiny Shakespeare corpus · Word-and-punctuation tokenization · Context length: 32 tokens · Dropout: 0.1.
+- **Training & Generation:** AdamW optimizer, cross-entropy loss, gradient clipping, train/validation split, and autoregressive next-token prediction.
+
+>**Project status:** Transformer implementation and initial training completed. ADAM-GPT supports autoregressive next-token prediction using a custom PyTorch Transformer, trained on the Tiny Shakespeare corpus. Next steps include systematic evaluation, training improvements, and controlled experiments.
 
 ---
 
@@ -95,7 +100,8 @@ flowchart TD
 │   │   ├── batching.py
 │   │   ├── bigram.py
 │   │   ├── dataset.py
-│   │   └── tokenizer.py
+│   │   ├── tokenizer.py
+│   │   └── transformer.py
 │   ├── checkpoints/
 │   └── data
 │       ├── processed
@@ -103,33 +109,18 @@ flowchart TD
 │           └── tinyshakespeare.txt
 ├── tests
 │   ├── test_stage2.py
+│   ├── test_stage3.py
 │   └── test_tokenizer.py
 ├── .gitignore
 ├── README.md
+├── Tinyshakespear_dataTraining.py
+├── main.ipynb
 ├── pyproject.toml
 ├── stage1_demo.py
 ├── stage2_demo.py
+├── stage3_demo.py
 └── uv.lock
 ```
-
-### Component responsibilities
-
-| Component | Responsibility |
-|---|---|
-| `tokenizer.py` | Builds the vocabulary and converts text to token IDs and back. |
-| `dataset.py` | Prepares the dataset, creates the train/validation split, and saves encoded data and metadata. |
-| `batching.py` | Loads encoded token IDs and creates input-target batches for next-token prediction. |
-| `bigram.py` | Implements the baseline neural bigram language model and calculates prediction loss. |
-| `raw_data/` | Stores the original text corpus used for training. |
-| `processed/` | Stores encoded training and validation data, vocabulary, and metadata. |
-| `test_tokenizer.py` | Tests tokenizer correctness and text/token-ID conversion. |
-| `test_stage2.py` | Tests batch creation, target shifting, data loading, loss calculation, and gradient validity. |
-| `main.py` | Project entry point for the current tokenizer demonstration and basic orchestration. |
-| `stage2_demo.py` | Runs the Stage 2 training pipeline, including batch creation, bigram model training, and validation-loss calculation. |
-| `pyproject.toml` | Defines project metadata, dependencies, Python requirements, and build configuration. |
-| `uv.lock` | Locks dependency versions to support reproducible environments. |
-
-The structure will evolve as ADAM introduces Transformer architecture, dedicated training and evaluation modules, and text generation capabilities.
 
 ## Implementation Pipeline
 
@@ -230,14 +221,6 @@ This installs the project dependencies and synchronizes the environment with `uv
 uv run pytest -v
 ```
 
-### 4. Run the project entry point
-
-```bash
-uv run python main.py
-```
-
-The entry point's available behavior depends on the current implementation.
-
 ## Dataset and Preprocessing
 
 The initial corpus is **Tiny Shakespeare**, a compact text dataset commonly used for character-level language-modeling experiments.
@@ -270,25 +253,6 @@ Planned validation checks include:
 
 Model quality should be assessed with held-out loss and carefully designed experiments rather than training loss alone.
 
-## Development Roadmap
-
-- [x] Establish the Python project structure
-- [x] Add the initial Tiny Shakespeare corpus
-- [x] Create processed dataset and vocabulary artifacts
-- [ ] Validate tokenizer tests and package imports
-- [ ] Implement and test next-token batch generation
-- [ ] Implement token and positional embeddings
-- [ ] Implement causal self-attention
-- [ ] Build Transformer decoder blocks
-- [ ] Implement the language-modeling head
-- [ ] Complete the training loop
-- [ ] Track training and validation loss
-- [ ] Implement checkpointing and text generation
-- [ ] Run baseline experiments and document results
-- [ ] Explore larger datasets and architecture ablations
-
-*Checklist items should be updated as each milestone is verified.*
-
 ## Research Direction
 
 ADAM-GPT is intended to grow beyond a basic implementation into an experimental platform for studying language-model behavior.
@@ -303,6 +267,34 @@ Potential research directions include:
 - Sampling strategies and generation quality
 
 Experiments will be documented with configurations, metrics, and reproducible procedures wherever possible.
+
+## 📚 References & Research Papers
+
+ADAM-GPT's architecture and implementation are informed by the following foundational research papers:
+
+1. **Attention Is All You Need (2017)** — Vaswani et al.  
+   Introduces the Transformer architecture, multi-head attention, and positional encoding.  
+   [Read paper](https://arxiv.org/abs/1706.03762)
+
+2. **Improving Language Understanding by Generative Pre-Training (2018)** — Radford et al.  
+   Introduces GPT-style generative pretraining using a Transformer decoder and autoregressive language modeling.  
+   [Read paper](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf)
+
+3. **Language Models are Unsupervised Multitask Learners (2019)** — Radford et al.  
+   Presents GPT-2 and explores scaling autoregressive language models for text generation.  
+   [Read paper](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)
+
+4. **Layer Normalization (2016)** — Ba, Kiros, and Hinton.  
+   Provides the theoretical foundation for LayerNorm, used in Transformer blocks.  
+   [Read paper](https://arxiv.org/abs/1607.06450)
+
+### Implementation Note
+
+ADAM-GPT is an independent PyTorch implementation inspired by the foundational ideas in Transformer and GPT research. It is not a pretrained GPT model or a reproduction of the complete original GPT/GPT-2 implementations.
+
+The current implementation uses a decoder-only Transformer with causal self-attention, token and positional embeddings, feed-forward networks, residual connections, and LayerNorm.
+
+**Note:** BERT is not a direct architectural reference for the current implementation because it uses a bidirectional encoder architecture rather than a causal, autoregressive decoder.
 
 ## Author
 
