@@ -1,0 +1,5026 @@
+{
+  "0": {
+    "bytes_hex": "00",
+    "text": "\u0000"
+  },
+  "1": {
+    "bytes_hex": "01",
+    "text": "\u0001"
+  },
+  "2": {
+    "bytes_hex": "02",
+    "text": "\u0002"
+  },
+  "3": {
+    "bytes_hex": "03",
+    "text": "\u0003"
+  },
+  "4": {
+    "bytes_hex": "04",
+    "text": "\u0004"
+  },
+  "5": {
+    "bytes_hex": "05",
+    "text": "\u0005"
+  },
+  "6": {
+    "bytes_hex": "06",
+    "text": "\u0006"
+  },
+  "7": {
+    "bytes_hex": "07",
+    "text": "\u0007"
+  },
+  "8": {
+    "bytes_hex": "08",
+    "text": "\b"
+  },
+  "9": {
+    "bytes_hex": "09",
+    "text": "\t"
+  },
+  "10": {
+    "bytes_hex": "0a",
+    "text": "\n"
+  },
+  "11": {
+    "bytes_hex": "0b",
+    "text": "\u000b"
+  },
+  "12": {
+    "bytes_hex": "0c",
+    "text": "\f"
+  },
+  "13": {
+    "bytes_hex": "0d",
+    "text": "\r"
+  },
+  "14": {
+    "bytes_hex": "0e",
+    "text": "\u000e"
+  },
+  "15": {
+    "bytes_hex": "0f",
+    "text": "\u000f"
+  },
+  "16": {
+    "bytes_hex": "10",
+    "text": "\u0010"
+  },
+  "17": {
+    "bytes_hex": "11",
+    "text": "\u0011"
+  },
+  "18": {
+    "bytes_hex": "12",
+    "text": "\u0012"
+  },
+  "19": {
+    "bytes_hex": "13",
+    "text": "\u0013"
+  },
+  "20": {
+    "bytes_hex": "14",
+    "text": "\u0014"
+  },
+  "21": {
+    "bytes_hex": "15",
+    "text": "\u0015"
+  },
+  "22": {
+    "bytes_hex": "16",
+    "text": "\u0016"
+  },
+  "23": {
+    "bytes_hex": "17",
+    "text": "\u0017"
+  },
+  "24": {
+    "bytes_hex": "18",
+    "text": "\u0018"
+  },
+  "25": {
+    "bytes_hex": "19",
+    "text": "\u0019"
+  },
+  "26": {
+    "bytes_hex": "1a",
+    "text": "\u001a"
+  },
+  "27": {
+    "bytes_hex": "1b",
+    "text": "\u001b"
+  },
+  "28": {
+    "bytes_hex": "1c",
+    "text": "\u001c"
+  },
+  "29": {
+    "bytes_hex": "1d",
+    "text": "\u001d"
+  },
+  "30": {
+    "bytes_hex": "1e",
+    "text": "\u001e"
+  },
+  "31": {
+    "bytes_hex": "1f",
+    "text": "\u001f"
+  },
+  "32": {
+    "bytes_hex": "20",
+    "text": " "
+  },
+  "33": {
+    "bytes_hex": "21",
+    "text": "!"
+  },
+  "34": {
+    "bytes_hex": "22",
+    "text": "\""
+  },
+  "35": {
+    "bytes_hex": "23",
+    "text": "#"
+  },
+  "36": {
+    "bytes_hex": "24",
+    "text": "$"
+  },
+  "37": {
+    "bytes_hex": "25",
+    "text": "%"
+  },
+  "38": {
+    "bytes_hex": "26",
+    "text": "&"
+  },
+  "39": {
+    "bytes_hex": "27",
+    "text": "'"
+  },
+  "40": {
+    "bytes_hex": "28",
+    "text": "("
+  },
+  "41": {
+    "bytes_hex": "29",
+    "text": ")"
+  },
+  "42": {
+    "bytes_hex": "2a",
+    "text": "*"
+  },
+  "43": {
+    "bytes_hex": "2b",
+    "text": "+"
+  },
+  "44": {
+    "bytes_hex": "2c",
+    "text": ","
+  },
+  "45": {
+    "bytes_hex": "2d",
+    "text": "-"
+  },
+  "46": {
+    "bytes_hex": "2e",
+    "text": "."
+  },
+  "47": {
+    "bytes_hex": "2f",
+    "text": "/"
+  },
+  "48": {
+    "bytes_hex": "30",
+    "text": "0"
+  },
+  "49": {
+    "bytes_hex": "31",
+    "text": "1"
+  },
+  "50": {
+    "bytes_hex": "32",
+    "text": "2"
+  },
+  "51": {
+    "bytes_hex": "33",
+    "text": "3"
+  },
+  "52": {
+    "bytes_hex": "34",
+    "text": "4"
+  },
+  "53": {
+    "bytes_hex": "35",
+    "text": "5"
+  },
+  "54": {
+    "bytes_hex": "36",
+    "text": "6"
+  },
+  "55": {
+    "bytes_hex": "37",
+    "text": "7"
+  },
+  "56": {
+    "bytes_hex": "38",
+    "text": "8"
+  },
+  "57": {
+    "bytes_hex": "39",
+    "text": "9"
+  },
+  "58": {
+    "bytes_hex": "3a",
+    "text": ":"
+  },
+  "59": {
+    "bytes_hex": "3b",
+    "text": ";"
+  },
+  "60": {
+    "bytes_hex": "3c",
+    "text": "<"
+  },
+  "61": {
+    "bytes_hex": "3d",
+    "text": "="
+  },
+  "62": {
+    "bytes_hex": "3e",
+    "text": ">"
+  },
+  "63": {
+    "bytes_hex": "3f",
+    "text": "?"
+  },
+  "64": {
+    "bytes_hex": "40",
+    "text": "@"
+  },
+  "65": {
+    "bytes_hex": "41",
+    "text": "A"
+  },
+  "66": {
+    "bytes_hex": "42",
+    "text": "B"
+  },
+  "67": {
+    "bytes_hex": "43",
+    "text": "C"
+  },
+  "68": {
+    "bytes_hex": "44",
+    "text": "D"
+  },
+  "69": {
+    "bytes_hex": "45",
+    "text": "E"
+  },
+  "70": {
+    "bytes_hex": "46",
+    "text": "F"
+  },
+  "71": {
+    "bytes_hex": "47",
+    "text": "G"
+  },
+  "72": {
+    "bytes_hex": "48",
+    "text": "H"
+  },
+  "73": {
+    "bytes_hex": "49",
+    "text": "I"
+  },
+  "74": {
+    "bytes_hex": "4a",
+    "text": "J"
+  },
+  "75": {
+    "bytes_hex": "4b",
+    "text": "K"
+  },
+  "76": {
+    "bytes_hex": "4c",
+    "text": "L"
+  },
+  "77": {
+    "bytes_hex": "4d",
+    "text": "M"
+  },
+  "78": {
+    "bytes_hex": "4e",
+    "text": "N"
+  },
+  "79": {
+    "bytes_hex": "4f",
+    "text": "O"
+  },
+  "80": {
+    "bytes_hex": "50",
+    "text": "P"
+  },
+  "81": {
+    "bytes_hex": "51",
+    "text": "Q"
+  },
+  "82": {
+    "bytes_hex": "52",
+    "text": "R"
+  },
+  "83": {
+    "bytes_hex": "53",
+    "text": "S"
+  },
+  "84": {
+    "bytes_hex": "54",
+    "text": "T"
+  },
+  "85": {
+    "bytes_hex": "55",
+    "text": "U"
+  },
+  "86": {
+    "bytes_hex": "56",
+    "text": "V"
+  },
+  "87": {
+    "bytes_hex": "57",
+    "text": "W"
+  },
+  "88": {
+    "bytes_hex": "58",
+    "text": "X"
+  },
+  "89": {
+    "bytes_hex": "59",
+    "text": "Y"
+  },
+  "90": {
+    "bytes_hex": "5a",
+    "text": "Z"
+  },
+  "91": {
+    "bytes_hex": "5b",
+    "text": "["
+  },
+  "92": {
+    "bytes_hex": "5c",
+    "text": "\\"
+  },
+  "93": {
+    "bytes_hex": "5d",
+    "text": "]"
+  },
+  "94": {
+    "bytes_hex": "5e",
+    "text": "^"
+  },
+  "95": {
+    "bytes_hex": "5f",
+    "text": "_"
+  },
+  "96": {
+    "bytes_hex": "60",
+    "text": "`"
+  },
+  "97": {
+    "bytes_hex": "61",
+    "text": "a"
+  },
+  "98": {
+    "bytes_hex": "62",
+    "text": "b"
+  },
+  "99": {
+    "bytes_hex": "63",
+    "text": "c"
+  },
+  "100": {
+    "bytes_hex": "64",
+    "text": "d"
+  },
+  "101": {
+    "bytes_hex": "65",
+    "text": "e"
+  },
+  "102": {
+    "bytes_hex": "66",
+    "text": "f"
+  },
+  "103": {
+    "bytes_hex": "67",
+    "text": "g"
+  },
+  "104": {
+    "bytes_hex": "68",
+    "text": "h"
+  },
+  "105": {
+    "bytes_hex": "69",
+    "text": "i"
+  },
+  "106": {
+    "bytes_hex": "6a",
+    "text": "j"
+  },
+  "107": {
+    "bytes_hex": "6b",
+    "text": "k"
+  },
+  "108": {
+    "bytes_hex": "6c",
+    "text": "l"
+  },
+  "109": {
+    "bytes_hex": "6d",
+    "text": "m"
+  },
+  "110": {
+    "bytes_hex": "6e",
+    "text": "n"
+  },
+  "111": {
+    "bytes_hex": "6f",
+    "text": "o"
+  },
+  "112": {
+    "bytes_hex": "70",
+    "text": "p"
+  },
+  "113": {
+    "bytes_hex": "71",
+    "text": "q"
+  },
+  "114": {
+    "bytes_hex": "72",
+    "text": "r"
+  },
+  "115": {
+    "bytes_hex": "73",
+    "text": "s"
+  },
+  "116": {
+    "bytes_hex": "74",
+    "text": "t"
+  },
+  "117": {
+    "bytes_hex": "75",
+    "text": "u"
+  },
+  "118": {
+    "bytes_hex": "76",
+    "text": "v"
+  },
+  "119": {
+    "bytes_hex": "77",
+    "text": "w"
+  },
+  "120": {
+    "bytes_hex": "78",
+    "text": "x"
+  },
+  "121": {
+    "bytes_hex": "79",
+    "text": "y"
+  },
+  "122": {
+    "bytes_hex": "7a",
+    "text": "z"
+  },
+  "123": {
+    "bytes_hex": "7b",
+    "text": "{"
+  },
+  "124": {
+    "bytes_hex": "7c",
+    "text": "|"
+  },
+  "125": {
+    "bytes_hex": "7d",
+    "text": "}"
+  },
+  "126": {
+    "bytes_hex": "7e",
+    "text": "~"
+  },
+  "127": {
+    "bytes_hex": "7f",
+    "text": "\u007f"
+  },
+  "128": {
+    "bytes_hex": "80",
+    "text": "\ufffd"
+  },
+  "129": {
+    "bytes_hex": "81",
+    "text": "\ufffd"
+  },
+  "130": {
+    "bytes_hex": "82",
+    "text": "\ufffd"
+  },
+  "131": {
+    "bytes_hex": "83",
+    "text": "\ufffd"
+  },
+  "132": {
+    "bytes_hex": "84",
+    "text": "\ufffd"
+  },
+  "133": {
+    "bytes_hex": "85",
+    "text": "\ufffd"
+  },
+  "134": {
+    "bytes_hex": "86",
+    "text": "\ufffd"
+  },
+  "135": {
+    "bytes_hex": "87",
+    "text": "\ufffd"
+  },
+  "136": {
+    "bytes_hex": "88",
+    "text": "\ufffd"
+  },
+  "137": {
+    "bytes_hex": "89",
+    "text": "\ufffd"
+  },
+  "138": {
+    "bytes_hex": "8a",
+    "text": "\ufffd"
+  },
+  "139": {
+    "bytes_hex": "8b",
+    "text": "\ufffd"
+  },
+  "140": {
+    "bytes_hex": "8c",
+    "text": "\ufffd"
+  },
+  "141": {
+    "bytes_hex": "8d",
+    "text": "\ufffd"
+  },
+  "142": {
+    "bytes_hex": "8e",
+    "text": "\ufffd"
+  },
+  "143": {
+    "bytes_hex": "8f",
+    "text": "\ufffd"
+  },
+  "144": {
+    "bytes_hex": "90",
+    "text": "\ufffd"
+  },
+  "145": {
+    "bytes_hex": "91",
+    "text": "\ufffd"
+  },
+  "146": {
+    "bytes_hex": "92",
+    "text": "\ufffd"
+  },
+  "147": {
+    "bytes_hex": "93",
+    "text": "\ufffd"
+  },
+  "148": {
+    "bytes_hex": "94",
+    "text": "\ufffd"
+  },
+  "149": {
+    "bytes_hex": "95",
+    "text": "\ufffd"
+  },
+  "150": {
+    "bytes_hex": "96",
+    "text": "\ufffd"
+  },
+  "151": {
+    "bytes_hex": "97",
+    "text": "\ufffd"
+  },
+  "152": {
+    "bytes_hex": "98",
+    "text": "\ufffd"
+  },
+  "153": {
+    "bytes_hex": "99",
+    "text": "\ufffd"
+  },
+  "154": {
+    "bytes_hex": "9a",
+    "text": "\ufffd"
+  },
+  "155": {
+    "bytes_hex": "9b",
+    "text": "\ufffd"
+  },
+  "156": {
+    "bytes_hex": "9c",
+    "text": "\ufffd"
+  },
+  "157": {
+    "bytes_hex": "9d",
+    "text": "\ufffd"
+  },
+  "158": {
+    "bytes_hex": "9e",
+    "text": "\ufffd"
+  },
+  "159": {
+    "bytes_hex": "9f",
+    "text": "\ufffd"
+  },
+  "160": {
+    "bytes_hex": "a0",
+    "text": "\ufffd"
+  },
+  "161": {
+    "bytes_hex": "a1",
+    "text": "\ufffd"
+  },
+  "162": {
+    "bytes_hex": "a2",
+    "text": "\ufffd"
+  },
+  "163": {
+    "bytes_hex": "a3",
+    "text": "\ufffd"
+  },
+  "164": {
+    "bytes_hex": "a4",
+    "text": "\ufffd"
+  },
+  "165": {
+    "bytes_hex": "a5",
+    "text": "\ufffd"
+  },
+  "166": {
+    "bytes_hex": "a6",
+    "text": "\ufffd"
+  },
+  "167": {
+    "bytes_hex": "a7",
+    "text": "\ufffd"
+  },
+  "168": {
+    "bytes_hex": "a8",
+    "text": "\ufffd"
+  },
+  "169": {
+    "bytes_hex": "a9",
+    "text": "\ufffd"
+  },
+  "170": {
+    "bytes_hex": "aa",
+    "text": "\ufffd"
+  },
+  "171": {
+    "bytes_hex": "ab",
+    "text": "\ufffd"
+  },
+  "172": {
+    "bytes_hex": "ac",
+    "text": "\ufffd"
+  },
+  "173": {
+    "bytes_hex": "ad",
+    "text": "\ufffd"
+  },
+  "174": {
+    "bytes_hex": "ae",
+    "text": "\ufffd"
+  },
+  "175": {
+    "bytes_hex": "af",
+    "text": "\ufffd"
+  },
+  "176": {
+    "bytes_hex": "b0",
+    "text": "\ufffd"
+  },
+  "177": {
+    "bytes_hex": "b1",
+    "text": "\ufffd"
+  },
+  "178": {
+    "bytes_hex": "b2",
+    "text": "\ufffd"
+  },
+  "179": {
+    "bytes_hex": "b3",
+    "text": "\ufffd"
+  },
+  "180": {
+    "bytes_hex": "b4",
+    "text": "\ufffd"
+  },
+  "181": {
+    "bytes_hex": "b5",
+    "text": "\ufffd"
+  },
+  "182": {
+    "bytes_hex": "b6",
+    "text": "\ufffd"
+  },
+  "183": {
+    "bytes_hex": "b7",
+    "text": "\ufffd"
+  },
+  "184": {
+    "bytes_hex": "b8",
+    "text": "\ufffd"
+  },
+  "185": {
+    "bytes_hex": "b9",
+    "text": "\ufffd"
+  },
+  "186": {
+    "bytes_hex": "ba",
+    "text": "\ufffd"
+  },
+  "187": {
+    "bytes_hex": "bb",
+    "text": "\ufffd"
+  },
+  "188": {
+    "bytes_hex": "bc",
+    "text": "\ufffd"
+  },
+  "189": {
+    "bytes_hex": "bd",
+    "text": "\ufffd"
+  },
+  "190": {
+    "bytes_hex": "be",
+    "text": "\ufffd"
+  },
+  "191": {
+    "bytes_hex": "bf",
+    "text": "\ufffd"
+  },
+  "192": {
+    "bytes_hex": "c0",
+    "text": "\ufffd"
+  },
+  "193": {
+    "bytes_hex": "c1",
+    "text": "\ufffd"
+  },
+  "194": {
+    "bytes_hex": "c2",
+    "text": "\ufffd"
+  },
+  "195": {
+    "bytes_hex": "c3",
+    "text": "\ufffd"
+  },
+  "196": {
+    "bytes_hex": "c4",
+    "text": "\ufffd"
+  },
+  "197": {
+    "bytes_hex": "c5",
+    "text": "\ufffd"
+  },
+  "198": {
+    "bytes_hex": "c6",
+    "text": "\ufffd"
+  },
+  "199": {
+    "bytes_hex": "c7",
+    "text": "\ufffd"
+  },
+  "200": {
+    "bytes_hex": "c8",
+    "text": "\ufffd"
+  },
+  "201": {
+    "bytes_hex": "c9",
+    "text": "\ufffd"
+  },
+  "202": {
+    "bytes_hex": "ca",
+    "text": "\ufffd"
+  },
+  "203": {
+    "bytes_hex": "cb",
+    "text": "\ufffd"
+  },
+  "204": {
+    "bytes_hex": "cc",
+    "text": "\ufffd"
+  },
+  "205": {
+    "bytes_hex": "cd",
+    "text": "\ufffd"
+  },
+  "206": {
+    "bytes_hex": "ce",
+    "text": "\ufffd"
+  },
+  "207": {
+    "bytes_hex": "cf",
+    "text": "\ufffd"
+  },
+  "208": {
+    "bytes_hex": "d0",
+    "text": "\ufffd"
+  },
+  "209": {
+    "bytes_hex": "d1",
+    "text": "\ufffd"
+  },
+  "210": {
+    "bytes_hex": "d2",
+    "text": "\ufffd"
+  },
+  "211": {
+    "bytes_hex": "d3",
+    "text": "\ufffd"
+  },
+  "212": {
+    "bytes_hex": "d4",
+    "text": "\ufffd"
+  },
+  "213": {
+    "bytes_hex": "d5",
+    "text": "\ufffd"
+  },
+  "214": {
+    "bytes_hex": "d6",
+    "text": "\ufffd"
+  },
+  "215": {
+    "bytes_hex": "d7",
+    "text": "\ufffd"
+  },
+  "216": {
+    "bytes_hex": "d8",
+    "text": "\ufffd"
+  },
+  "217": {
+    "bytes_hex": "d9",
+    "text": "\ufffd"
+  },
+  "218": {
+    "bytes_hex": "da",
+    "text": "\ufffd"
+  },
+  "219": {
+    "bytes_hex": "db",
+    "text": "\ufffd"
+  },
+  "220": {
+    "bytes_hex": "dc",
+    "text": "\ufffd"
+  },
+  "221": {
+    "bytes_hex": "dd",
+    "text": "\ufffd"
+  },
+  "222": {
+    "bytes_hex": "de",
+    "text": "\ufffd"
+  },
+  "223": {
+    "bytes_hex": "df",
+    "text": "\ufffd"
+  },
+  "224": {
+    "bytes_hex": "e0",
+    "text": "\ufffd"
+  },
+  "225": {
+    "bytes_hex": "e1",
+    "text": "\ufffd"
+  },
+  "226": {
+    "bytes_hex": "e2",
+    "text": "\ufffd"
+  },
+  "227": {
+    "bytes_hex": "e3",
+    "text": "\ufffd"
+  },
+  "228": {
+    "bytes_hex": "e4",
+    "text": "\ufffd"
+  },
+  "229": {
+    "bytes_hex": "e5",
+    "text": "\ufffd"
+  },
+  "230": {
+    "bytes_hex": "e6",
+    "text": "\ufffd"
+  },
+  "231": {
+    "bytes_hex": "e7",
+    "text": "\ufffd"
+  },
+  "232": {
+    "bytes_hex": "e8",
+    "text": "\ufffd"
+  },
+  "233": {
+    "bytes_hex": "e9",
+    "text": "\ufffd"
+  },
+  "234": {
+    "bytes_hex": "ea",
+    "text": "\ufffd"
+  },
+  "235": {
+    "bytes_hex": "eb",
+    "text": "\ufffd"
+  },
+  "236": {
+    "bytes_hex": "ec",
+    "text": "\ufffd"
+  },
+  "237": {
+    "bytes_hex": "ed",
+    "text": "\ufffd"
+  },
+  "238": {
+    "bytes_hex": "ee",
+    "text": "\ufffd"
+  },
+  "239": {
+    "bytes_hex": "ef",
+    "text": "\ufffd"
+  },
+  "240": {
+    "bytes_hex": "f0",
+    "text": "\ufffd"
+  },
+  "241": {
+    "bytes_hex": "f1",
+    "text": "\ufffd"
+  },
+  "242": {
+    "bytes_hex": "f2",
+    "text": "\ufffd"
+  },
+  "243": {
+    "bytes_hex": "f3",
+    "text": "\ufffd"
+  },
+  "244": {
+    "bytes_hex": "f4",
+    "text": "\ufffd"
+  },
+  "245": {
+    "bytes_hex": "f5",
+    "text": "\ufffd"
+  },
+  "246": {
+    "bytes_hex": "f6",
+    "text": "\ufffd"
+  },
+  "247": {
+    "bytes_hex": "f7",
+    "text": "\ufffd"
+  },
+  "248": {
+    "bytes_hex": "f8",
+    "text": "\ufffd"
+  },
+  "249": {
+    "bytes_hex": "f9",
+    "text": "\ufffd"
+  },
+  "250": {
+    "bytes_hex": "fa",
+    "text": "\ufffd"
+  },
+  "251": {
+    "bytes_hex": "fb",
+    "text": "\ufffd"
+  },
+  "252": {
+    "bytes_hex": "fc",
+    "text": "\ufffd"
+  },
+  "253": {
+    "bytes_hex": "fd",
+    "text": "\ufffd"
+  },
+  "254": {
+    "bytes_hex": "fe",
+    "text": "\ufffd"
+  },
+  "255": {
+    "bytes_hex": "ff",
+    "text": "\ufffd"
+  },
+  "256": {
+    "bytes_hex": "6520",
+    "text": "e "
+  },
+  "257": {
+    "bytes_hex": "7468",
+    "text": "th"
+  },
+  "258": {
+    "bytes_hex": "7420",
+    "text": "t "
+  },
+  "259": {
+    "bytes_hex": "7320",
+    "text": "s "
+  },
+  "260": {
+    "bytes_hex": "6420",
+    "text": "d "
+  },
+  "261": {
+    "bytes_hex": "2c20",
+    "text": ", "
+  },
+  "262": {
+    "bytes_hex": "6f75",
+    "text": "ou"
+  },
+  "263": {
+    "bytes_hex": "6572",
+    "text": "er"
+  },
+  "264": {
+    "bytes_hex": "696e",
+    "text": "in"
+  },
+  "265": {
+    "bytes_hex": "7920",
+    "text": "y "
+  },
+  "266": {
+    "bytes_hex": "616e",
+    "text": "an"
+  },
+  "267": {
+    "bytes_hex": "6f72",
+    "text": "or"
+  },
+  "268": {
+    "bytes_hex": "3a0a",
+    "text": ":\n"
+  },
+  "269": {
+    "bytes_hex": "6f20",
+    "text": "o "
+  },
+  "270": {
+    "bytes_hex": "656e",
+    "text": "en"
+  },
+  "271": {
+    "bytes_hex": "6172",
+    "text": "ar"
+  },
+  "272": {
+    "bytes_hex": "0a0a",
+    "text": "\n\n"
+  },
+  "273": {
+    "bytes_hex": "207468",
+    "text": " th"
+  },
+  "274": {
+    "bytes_hex": "6f6e",
+    "text": "on"
+  },
+  "275": {
+    "bytes_hex": "6c6c",
+    "text": "ll"
+  },
+  "276": {
+    "bytes_hex": "6861",
+    "text": "ha"
+  },
+  "277": {
+    "bytes_hex": "2c0a",
+    "text": ",\n"
+  },
+  "278": {
+    "bytes_hex": "697320",
+    "text": "is "
+  },
+  "279": {
+    "bytes_hex": "6573",
+    "text": "es"
+  },
+  "280": {
+    "bytes_hex": "2e0a0a",
+    "text": ".\n\n"
+  },
+  "281": {
+    "bytes_hex": "796f75",
+    "text": "you"
+  },
+  "282": {
+    "bytes_hex": "2073",
+    "text": " s"
+  },
+  "283": {
+    "bytes_hex": "746f20",
+    "text": "to "
+  },
+  "284": {
+    "bytes_hex": "6561",
+    "text": "ea"
+  },
+  "285": {
+    "bytes_hex": "616e6420",
+    "text": "and "
+  },
+  "286": {
+    "bytes_hex": "6f77",
+    "text": "ow"
+  },
+  "287": {
+    "bytes_hex": "6f66",
+    "text": "of"
+  },
+  "288": {
+    "bytes_hex": "206d",
+    "text": " m"
+  },
+  "289": {
+    "bytes_hex": "2077",
+    "text": " w"
+  },
+  "290": {
+    "bytes_hex": "2068",
+    "text": " h"
+  },
+  "291": {
+    "bytes_hex": "696e67",
+    "text": "ing"
+  },
+  "292": {
+    "bytes_hex": "6f6d",
+    "text": "om"
+  },
+  "293": {
+    "bytes_hex": "2061",
+    "text": " a"
+  },
+  "294": {
+    "bytes_hex": "74686520",
+    "text": "the "
+  },
+  "295": {
+    "bytes_hex": "6368",
+    "text": "ch"
+  },
+  "296": {
+    "bytes_hex": "7374",
+    "text": "st"
+  },
+  "297": {
+    "bytes_hex": "2062",
+    "text": " b"
+  },
+  "298": {
+    "bytes_hex": "6e6f",
+    "text": "no"
+  },
+  "299": {
+    "bytes_hex": "666f72",
+    "text": "for"
+  },
+  "300": {
+    "bytes_hex": "6972",
+    "text": "ir"
+  },
+  "301": {
+    "bytes_hex": "766520",
+    "text": "ve "
+  },
+  "302": {
+    "bytes_hex": "7365",
+    "text": "se"
+  },
+  "303": {
+    "bytes_hex": "697468",
+    "text": "ith"
+  },
+  "304": {
+    "bytes_hex": "2074686520",
+    "text": " the "
+  },
+  "305": {
+    "bytes_hex": "652c20",
+    "text": "e, "
+  },
+  "306": {
+    "bytes_hex": "6c69",
+    "text": "li"
+  },
+  "307": {
+    "bytes_hex": "5468",
+    "text": "Th"
+  },
+  "308": {
+    "bytes_hex": "6c6c20",
+    "text": "ll "
+  },
+  "309": {
+    "bytes_hex": "7265",
+    "text": "re"
+  },
+  "310": {
+    "bytes_hex": "617420",
+    "text": "at "
+  },
+  "311": {
+    "bytes_hex": "696d",
+    "text": "im"
+  },
+  "312": {
+    "bytes_hex": "656172",
+    "text": "ear"
+  },
+  "313": {
+    "bytes_hex": "6974",
+    "text": "it"
+  },
+  "314": {
+    "bytes_hex": "737420",
+    "text": "st "
+  },
+  "315": {
+    "bytes_hex": "416e",
+    "text": "An"
+  },
+  "316": {
+    "bytes_hex": "4920",
+    "text": "I "
+  },
+  "317": {
+    "bytes_hex": "6f6f",
+    "text": "oo"
+  },
+  "318": {
+    "bytes_hex": "6768",
+    "text": "gh"
+  },
+  "319": {
+    "bytes_hex": "6174",
+    "text": "at"
+  },
+  "320": {
+    "bytes_hex": "6973",
+    "text": "is"
+  },
+  "321": {
+    "bytes_hex": "6f7572",
+    "text": "our"
+  },
+  "322": {
+    "bytes_hex": "6565",
+    "text": "ee"
+  },
+  "323": {
+    "bytes_hex": "657220",
+    "text": "er "
+  },
+  "324": {
+    "bytes_hex": "277320",
+    "text": "'s "
+  },
+  "325": {
+    "bytes_hex": "416e6420",
+    "text": "And "
+  },
+  "326": {
+    "bytes_hex": "6c65",
+    "text": "le"
+  },
+  "327": {
+    "bytes_hex": "6e6f7420",
+    "text": "not "
+  },
+  "328": {
+    "bytes_hex": "6d7920",
+    "text": "my "
+  },
+  "329": {
+    "bytes_hex": "7572",
+    "text": "ur"
+  },
+  "330": {
+    "bytes_hex": "3b0a",
+    "text": ";\n"
+  },
+  "331": {
+    "bytes_hex": "2e0a",
+    "text": ".\n"
+  },
+  "332": {
+    "bytes_hex": "796f7572",
+    "text": "your"
+  },
+  "333": {
+    "bytes_hex": "7261",
+    "text": "ra"
+  },
+  "334": {
+    "bytes_hex": "7269",
+    "text": "ri"
+  },
+  "335": {
+    "bytes_hex": "68617420",
+    "text": "hat "
+  },
+  "336": {
+    "bytes_hex": "6c6420",
+    "text": "ld "
+  },
+  "337": {
+    "bytes_hex": "6f6620",
+    "text": "of "
+  },
+  "338": {
+    "bytes_hex": "757420",
+    "text": "ut "
+  },
+  "339": {
+    "bytes_hex": "6c61",
+    "text": "la"
+  },
+  "340": {
+    "bytes_hex": "726f",
+    "text": "ro"
+  },
+  "341": {
+    "bytes_hex": "656420",
+    "text": "ed "
+  },
+  "342": {
+    "bytes_hex": "697420",
+    "text": "it "
+  },
+  "343": {
+    "bytes_hex": "657320",
+    "text": "es "
+  },
+  "344": {
+    "bytes_hex": "454e",
+    "text": "EN"
+  },
+  "345": {
+    "bytes_hex": "65726520",
+    "text": "ere "
+  },
+  "346": {
+    "bytes_hex": "642c20",
+    "text": "d, "
+  },
+  "347": {
+    "bytes_hex": "6b6520",
+    "text": "ke "
+  },
+  "348": {
+    "bytes_hex": "756e",
+    "text": "un"
+  },
+  "349": {
+    "bytes_hex": "533a0a",
+    "text": "S:\n"
+  },
+  "350": {
+    "bytes_hex": "494e",
+    "text": "IN"
+  },
+  "351": {
+    "bytes_hex": "2064",
+    "text": " d"
+  },
+  "352": {
+    "bytes_hex": "792c20",
+    "text": "y, "
+  },
+  "353": {
+    "bytes_hex": "617320",
+    "text": "as "
+  },
+  "354": {
+    "bytes_hex": "616c",
+    "text": "al"
+  },
+  "355": {
+    "bytes_hex": "77697468",
+    "text": "with"
+  },
+  "356": {
+    "bytes_hex": "3f0a0a",
+    "text": "?\n\n"
+  },
+  "357": {
+    "bytes_hex": "7468617420",
+    "text": "that "
+  },
+  "358": {
+    "bytes_hex": "6365",
+    "text": "ce"
+  },
+  "359": {
+    "bytes_hex": "696e6720",
+    "text": "ing "
+  },
+  "360": {
+    "bytes_hex": "6861766520",
+    "text": "have "
+  },
+  "361": {
+    "bytes_hex": "746865",
+    "text": "the"
+  },
+  "362": {
+    "bytes_hex": "5768",
+    "text": "Wh"
+  },
+  "363": {
+    "bytes_hex": "6661",
+    "text": "fa"
+  },
+  "364": {
+    "bytes_hex": "7368",
+    "text": "sh"
+  },
+  "365": {
+    "bytes_hex": "656e74",
+    "text": "ent"
+  },
+  "366": {
+    "bytes_hex": "636520",
+    "text": "ce "
+  },
+  "367": {
+    "bytes_hex": "2063",
+    "text": " c"
+  },
+  "368": {
+    "bytes_hex": "4152",
+    "text": "AR"
+  },
+  "369": {
+    "bytes_hex": "2e20",
+    "text": ". "
+  },
+  "370": {
+    "bytes_hex": "2070",
+    "text": " p"
+  },
+  "371": {
+    "bytes_hex": "6265",
+    "text": "be"
+  },
+  "372": {
+    "bytes_hex": "74686572",
+    "text": "ther"
+  },
+  "373": {
+    "bytes_hex": "6d61",
+    "text": "ma"
+  },
+  "374": {
+    "bytes_hex": "6c6f",
+    "text": "lo"
+  },
+  "375": {
+    "bytes_hex": "736520",
+    "text": "se "
+  },
+  "376": {
+    "bytes_hex": "74686f75",
+    "text": "thou"
+  },
+  "377": {
+    "bytes_hex": "732c20",
+    "text": "s, "
+  },
+  "378": {
+    "bytes_hex": "7768",
+    "text": "wh"
+  },
+  "379": {
+    "bytes_hex": "636b",
+    "text": "ck"
+  },
+  "380": {
+    "bytes_hex": "3b20",
+    "text": "; "
+  },
+  "381": {
+    "bytes_hex": "6d6520",
+    "text": "me "
+  },
+  "382": {
+    "bytes_hex": "276420",
+    "text": "'d "
+  },
+  "383": {
+    "bytes_hex": "696c",
+    "text": "il"
+  },
+  "384": {
+    "bytes_hex": "4f3a0a",
+    "text": "O:\n"
+  },
+  "385": {
+    "bytes_hex": "6e6f77",
+    "text": "now"
+  },
+  "386": {
+    "bytes_hex": "696c6c",
+    "text": "ill"
+  },
+  "387": {
+    "bytes_hex": "6f756c6420",
+    "text": "ould "
+  },
+  "388": {
+    "bytes_hex": "726561",
+    "text": "rea"
+  },
+  "389": {
+    "bytes_hex": "626520",
+    "text": "be "
+  },
+  "390": {
+    "bytes_hex": "650a",
+    "text": "e\n"
+  },
+  "391": {
+    "bytes_hex": "55533a0a",
+    "text": "US:\n"
+  },
+  "392": {
+    "bytes_hex": "656e20",
+    "text": "en "
+  },
+  "393": {
+    "bytes_hex": "766572",
+    "text": "ver"
+  },
+  "394": {
+    "bytes_hex": "742c20",
+    "text": "t, "
+  },
+  "395": {
+    "bytes_hex": "656c6c",
+    "text": "ell"
+  },
+  "396": {
+    "bytes_hex": "206d7920",
+    "text": " my "
+  },
+  "397": {
+    "bytes_hex": "636f6d",
+    "text": "com"
+  },
+  "398": {
+    "bytes_hex": "686520",
+    "text": "he "
+  },
+  "399": {
+    "bytes_hex": "6c7920",
+    "text": "ly "
+  },
+  "400": {
+    "bytes_hex": "2074",
+    "text": " t"
+  },
+  "401": {
+    "bytes_hex": "6469",
+    "text": "di"
+  },
+  "402": {
+    "bytes_hex": "20746f20",
+    "text": " to "
+  },
+  "403": {
+    "bytes_hex": "6c6520",
+    "text": "le "
+  },
+  "404": {
+    "bytes_hex": "2049",
+    "text": " I"
+  },
+  "405": {
+    "bytes_hex": "696f6e",
+    "text": "ion"
+  },
+  "406": {
+    "bytes_hex": "746572",
+    "text": "ter"
+  },
+  "407": {
+    "bytes_hex": "54686520",
+    "text": "The "
+  },
+  "408": {
+    "bytes_hex": "2067",
+    "text": " g"
+  },
+  "409": {
+    "bytes_hex": "617920",
+    "text": "ay "
+  },
+  "410": {
+    "bytes_hex": "656d",
+    "text": "em"
+  },
+  "411": {
+    "bytes_hex": "61696e",
+    "text": "ain"
+  },
+  "412": {
+    "bytes_hex": "696768",
+    "text": "igh"
+  },
+  "413": {
+    "bytes_hex": "7570",
+    "text": "up"
+  },
+  "414": {
+    "bytes_hex": "546f20",
+    "text": "To "
+  },
+  "415": {
+    "bytes_hex": "616e64",
+    "text": "and"
+  },
+  "416": {
+    "bytes_hex": "6966",
+    "text": "if"
+  },
+  "417": {
+    "bytes_hex": "6f6c",
+    "text": "ol"
+  },
+  "418": {
+    "bytes_hex": "2066",
+    "text": " f"
+  },
+  "419": {
+    "bytes_hex": "68696d",
+    "text": "him"
+  },
+  "420": {
+    "bytes_hex": "656c",
+    "text": "el"
+  },
+  "421": {
+    "bytes_hex": "2c0a416e6420",
+    "text": ",\nAnd "
+  },
+  "422": {
+    "bytes_hex": "6f7264",
+    "text": "ord"
+  },
+  "423": {
+    "bytes_hex": "61726520",
+    "text": "are "
+  },
+  "424": {
+    "bytes_hex": "494e47",
+    "text": "ING"
+  },
+  "425": {
+    "bytes_hex": "20796f75",
+    "text": " you"
+  },
+  "426": {
+    "bytes_hex": "7275",
+    "text": "ru"
+  },
+  "427": {
+    "bytes_hex": "696368",
+    "text": "ich"
+  },
+  "428": {
+    "bytes_hex": "696c6c20",
+    "text": "ill "
+  },
+  "429": {
+    "bytes_hex": "68697320",
+    "text": "his "
+  },
+  "430": {
+    "bytes_hex": "636f6e",
+    "text": "con"
+  },
+  "431": {
+    "bytes_hex": "6f6f6420",
+    "text": "ood "
+  },
+  "432": {
+    "bytes_hex": "726f6d",
+    "text": "rom"
+  },
+  "433": {
+    "bytes_hex": "6f776e",
+    "text": "own"
+  },
+  "434": {
+    "bytes_hex": "6d616e",
+    "text": "man"
+  },
+  "435": {
+    "bytes_hex": "6564",
+    "text": "ed"
+  },
+  "436": {
+    "bytes_hex": "6e65",
+    "text": "ne"
+  },
+  "437": {
+    "bytes_hex": "6179",
+    "text": "ay"
+  },
+  "438": {
+    "bytes_hex": "6f756e",
+    "text": "oun"
+  },
+  "439": {
+    "bytes_hex": "4f52",
+    "text": "OR"
+  },
+  "440": {
+    "bytes_hex": "6167",
+    "text": "ag"
+  },
+  "441": {
+    "bytes_hex": "73656c",
+    "text": "sel"
+  },
+  "442": {
+    "bytes_hex": "652e0a0a",
+    "text": "e.\n\n"
+  },
+  "443": {
+    "bytes_hex": "494f3a0a",
+    "text": "IO:\n"
+  },
+  "444": {
+    "bytes_hex": "7573",
+    "text": "us"
+  },
+  "445": {
+    "bytes_hex": "2068697320",
+    "text": " his "
+  },
+  "446": {
+    "bytes_hex": "657420",
+    "text": "et "
+  },
+  "447": {
+    "bytes_hex": "6964",
+    "text": "id"
+  },
+  "448": {
+    "bytes_hex": "4552",
+    "text": "ER"
+  },
+  "449": {
+    "bytes_hex": "652c0a",
+    "text": "e,\n"
+  },
+  "450": {
+    "bytes_hex": "20616e6420",
+    "text": " and "
+  },
+  "451": {
+    "bytes_hex": "210a",
+    "text": "!\n"
+  },
+  "452": {
+    "bytes_hex": "736861",
+    "text": "sha"
+  },
+  "453": {
+    "bytes_hex": "726573",
+    "text": "res"
+  },
+  "454": {
+    "bytes_hex": "7175",
+    "text": "qu"
+  },
+  "455": {
+    "bytes_hex": "5468617420",
+    "text": "That "
+  },
+  "456": {
+    "bytes_hex": "4c41",
+    "text": "LA"
+  },
+  "457": {
+    "bytes_hex": "4b494e47",
+    "text": "KING"
+  },
+  "458": {
+    "bytes_hex": "616c6c",
+    "text": "all"
+  },
+  "459": {
+    "bytes_hex": "706f",
+    "text": "po"
+  },
+  "460": {
+    "bytes_hex": "756c",
+    "text": "ul"
+  },
+  "461": {
+    "bytes_hex": "6574",
+    "text": "et"
+  },
+  "462": {
+    "bytes_hex": "5543",
+    "text": "UC"
+  },
+  "463": {
+    "bytes_hex": "20696e",
+    "text": " in"
+  },
+  "464": {
+    "bytes_hex": "616d",
+    "text": "am"
+  },
+  "465": {
+    "bytes_hex": "20746865",
+    "text": " the"
+  },
+  "466": {
+    "bytes_hex": "74687920",
+    "text": "thy "
+  },
+  "467": {
+    "bytes_hex": "210a0a",
+    "text": "!\n\n"
+  },
+  "468": {
+    "bytes_hex": "730a",
+    "text": "s\n"
+  },
+  "469": {
+    "bytes_hex": "627920",
+    "text": "by "
+  },
+  "470": {
+    "bytes_hex": "6d6f72",
+    "text": "mor"
+  },
+  "471": {
+    "bytes_hex": "6e6f20",
+    "text": "no "
+  },
+  "472": {
+    "bytes_hex": "2068696d",
+    "text": " him"
+  },
+  "473": {
+    "bytes_hex": "4943",
+    "text": "IC"
+  },
+  "474": {
+    "bytes_hex": "207468697320",
+    "text": " this "
+  },
+  "475": {
+    "bytes_hex": "7468697320",
+    "text": "this "
+  },
+  "476": {
+    "bytes_hex": "7370",
+    "text": "sp"
+  },
+  "477": {
+    "bytes_hex": "207468617420",
+    "text": " that "
+  },
+  "478": {
+    "bytes_hex": "3f0a",
+    "text": "?\n"
+  },
+  "479": {
+    "bytes_hex": "686572",
+    "text": "her"
+  },
+  "480": {
+    "bytes_hex": "4554",
+    "text": "ET"
+  },
+  "481": {
+    "bytes_hex": "6f6e67",
+    "text": "ong"
+  },
+  "482": {
+    "bytes_hex": "6f7468",
+    "text": "oth"
+  },
+  "483": {
+    "bytes_hex": "62757420",
+    "text": "but "
+  },
+  "484": {
+    "bytes_hex": "7375",
+    "text": "su"
+  },
+  "485": {
+    "bytes_hex": "466f72",
+    "text": "For"
+  },
+  "486": {
+    "bytes_hex": "42757420",
+    "text": "But "
+  },
+  "487": {
+    "bytes_hex": "492077",
+    "text": "I w"
+  },
+  "488": {
+    "bytes_hex": "65737420",
+    "text": "est "
+  },
+  "489": {
+    "bytes_hex": "2c20616e6420",
+    "text": ", and "
+  },
+  "490": {
+    "bytes_hex": "6f6e6520",
+    "text": "one "
+  },
+  "491": {
+    "bytes_hex": "6563",
+    "text": "ec"
+  },
+  "492": {
+    "bytes_hex": "646f20",
+    "text": "do "
+  },
+  "493": {
+    "bytes_hex": "4955533a0a",
+    "text": "IUS:\n"
+  },
+  "494": {
+    "bytes_hex": "415244",
+    "text": "ARD"
+  },
+  "495": {
+    "bytes_hex": "4b494e4720",
+    "text": "KING "
+  },
+  "496": {
+    "bytes_hex": "656e64",
+    "text": "end"
+  },
+  "497": {
+    "bytes_hex": "206f66",
+    "text": " of"
+  },
+  "498": {
+    "bytes_hex": "2077697468",
+    "text": " with"
+  },
+  "499": {
+    "bytes_hex": "7574",
+    "text": "ut"
+  },
+  "500": {
+    "bytes_hex": "732c0a",
+    "text": "s,\n"
+  },
+  "501": {
+    "bytes_hex": "757320",
+    "text": "us "
+  },
+  "502": {
+    "bytes_hex": "73656c66",
+    "text": "self"
+  },
+  "503": {
+    "bytes_hex": "746f",
+    "text": "to"
+  },
+  "504": {
+    "bytes_hex": "65737320",
+    "text": "ess "
+  },
+  "505": {
+    "bytes_hex": "6b6e6f77",
+    "text": "know"
+  },
+  "506": {
+    "bytes_hex": "6b696e67",
+    "text": "king"
+  },
+  "507": {
+    "bytes_hex": "6f6d6520",
+    "text": "ome "
+  },
+  "508": {
+    "bytes_hex": "617264",
+    "text": "ard"
+  },
+  "509": {
+    "bytes_hex": "4553",
+    "text": "ES"
+  },
+  "510": {
+    "bytes_hex": "6f2c20",
+    "text": "o, "
+  },
+  "511": {
+    "bytes_hex": "207768",
+    "text": " wh"
+  },
+  "512": {
+    "bytes_hex": "616b6520",
+    "text": "ake "
+  },
+  "513": {
+    "bytes_hex": "6164",
+    "text": "ad"
+  },
+  "514": {
+    "bytes_hex": "6c6561",
+    "text": "lea"
+  },
+  "515": {
+    "bytes_hex": "68656172",
+    "text": "hear"
+  },
+  "516": {
+    "bytes_hex": "776f72",
+    "text": "wor"
+  },
+  "517": {
+    "bytes_hex": "656e7420",
+    "text": "ent "
+  },
+  "518": {
+    "bytes_hex": "453a0a",
+    "text": "E:\n"
+  },
+  "519": {
+    "bytes_hex": "207374",
+    "text": " st"
+  },
+  "520": {
+    "bytes_hex": "6f70",
+    "text": "op"
+  },
+  "521": {
+    "bytes_hex": "454c",
+    "text": "EL"
+  },
+  "522": {
+    "bytes_hex": "696e20",
+    "text": "in "
+  },
+  "523": {
+    "bytes_hex": "20626520",
+    "text": " be "
+  },
+  "524": {
+    "bytes_hex": "6963",
+    "text": "ic"
+  },
+  "525": {
+    "bytes_hex": "657374",
+    "text": "est"
+  },
+  "526": {
+    "bytes_hex": "2074686f75",
+    "text": " thou"
+  },
+  "527": {
+    "bytes_hex": "6d6f",
+    "text": "mo"
+  },
+  "528": {
+    "bytes_hex": "4d7920",
+    "text": "My "
+  },
+  "529": {
+    "bytes_hex": "6f757320",
+    "text": "ous "
+  },
+  "530": {
+    "bytes_hex": "2d2d",
+    "text": "--"
+  },
+  "531": {
+    "bytes_hex": "6c6f6f",
+    "text": "loo"
+  },
+  "532": {
+    "bytes_hex": "776520",
+    "text": "we "
+  },
+  "533": {
+    "bytes_hex": "796f7520",
+    "text": "you "
+  },
+  "534": {
+    "bytes_hex": "736f20",
+    "text": "so "
+  },
+  "535": {
+    "bytes_hex": "640a",
+    "text": "d\n"
+  },
+  "536": {
+    "bytes_hex": "736972",
+    "text": "sir"
+  },
+  "537": {
+    "bytes_hex": "76656e",
+    "text": "ven"
+  },
+  "538": {
+    "bytes_hex": "6361",
+    "text": "ca"
+  },
+  "539": {
+    "bytes_hex": "646561",
+    "text": "dea"
+  },
+  "540": {
+    "bytes_hex": "796f757220",
+    "text": "your "
+  },
+  "541": {
+    "bytes_hex": "3a20",
+    "text": ": "
+  },
+  "542": {
+    "bytes_hex": "2774",
+    "text": "'t"
+  },
+  "543": {
+    "bytes_hex": "2074687920",
+    "text": " thy "
+  },
+  "544": {
+    "bytes_hex": "66726f6d",
+    "text": "from"
+  },
+  "545": {
+    "bytes_hex": "656570",
+    "text": "eep"
+  },
+  "546": {
+    "bytes_hex": "4927",
+    "text": "I'"
+  },
+  "547": {
+    "bytes_hex": "6c6f7264",
+    "text": "lord"
+  },
+  "548": {
+    "bytes_hex": "616e20",
+    "text": "an "
+  },
+  "549": {
+    "bytes_hex": "2e0a0a43",
+    "text": ".\n\nC"
+  },
+  "550": {
+    "bytes_hex": "6465",
+    "text": "de"
+  },
+  "551": {
+    "bytes_hex": "72616e",
+    "text": "ran"
+  },
+  "552": {
+    "bytes_hex": "657265",
+    "text": "ere"
+  },
+  "553": {
+    "bytes_hex": "697368",
+    "text": "ish"
+  },
+  "554": {
+    "bytes_hex": "20686520",
+    "text": " he "
+  },
+  "555": {
+    "bytes_hex": "3a0a57",
+    "text": ":\nW"
+  },
+  "556": {
+    "bytes_hex": "7361",
+    "text": "sa"
+  },
+  "557": {
+    "bytes_hex": "492073",
+    "text": "I s"
+  },
+  "558": {
+    "bytes_hex": "20616d",
+    "text": " am"
+  },
+  "559": {
+    "bytes_hex": "2120",
+    "text": "! "
+  },
+  "560": {
+    "bytes_hex": "740a",
+    "text": "t\n"
+  },
+  "561": {
+    "bytes_hex": "75737420",
+    "text": "ust "
+  },
+  "562": {
+    "bytes_hex": "696e6b",
+    "text": "ink"
+  },
+  "563": {
+    "bytes_hex": "676f6f6420",
+    "text": "good "
+  },
+  "564": {
+    "bytes_hex": "68617468",
+    "text": "hath"
+  },
+  "565": {
+    "bytes_hex": "69766520",
+    "text": "ive "
+  },
+  "566": {
+    "bytes_hex": "756368",
+    "text": "uch"
+  },
+  "567": {
+    "bytes_hex": "4f4c",
+    "text": "OL"
+  },
+  "568": {
+    "bytes_hex": "4152442049",
+    "text": "ARD I"
+  },
+  "569": {
+    "bytes_hex": "417320",
+    "text": "As "
+  },
+  "570": {
+    "bytes_hex": "736f6e",
+    "text": "son"
+  },
+  "571": {
+    "bytes_hex": "6162",
+    "text": "ab"
+  },
+  "572": {
+    "bytes_hex": "65616b",
+    "text": "eak"
+  },
+  "573": {
+    "bytes_hex": "666f7220",
+    "text": "for "
+  },
+  "574": {
+    "bytes_hex": "6120",
+    "text": "a "
+  },
+  "575": {
+    "bytes_hex": "6369",
+    "text": "ci"
+  },
+  "576": {
+    "bytes_hex": "726f77",
+    "text": "row"
+  },
+  "577": {
+    "bytes_hex": "4f4d",
+    "text": "OM"
+  },
+  "578": {
+    "bytes_hex": "7665",
+    "text": "ve"
+  },
+  "579": {
+    "bytes_hex": "6f756c",
+    "text": "oul"
+  },
+  "580": {
+    "bytes_hex": "646572",
+    "text": "der"
+  },
+  "581": {
+    "bytes_hex": "7377",
+    "text": "sw"
+  },
+  "582": {
+    "bytes_hex": "5920",
+    "text": "Y "
+  },
+  "583": {
+    "bytes_hex": "4520",
+    "text": "E "
+  },
+  "584": {
+    "bytes_hex": "3a0a48",
+    "text": ":\nH"
+  },
+  "585": {
+    "bytes_hex": "696e6520",
+    "text": "ine "
+  },
+  "586": {
+    "bytes_hex": "657373",
+    "text": "ess"
+  },
+  "587": {
+    "bytes_hex": "596f75",
+    "text": "You"
+  },
+  "588": {
+    "bytes_hex": "7072",
+    "text": "pr"
+  },
+  "589": {
+    "bytes_hex": "70726f",
+    "text": "pro"
+  },
+  "590": {
+    "bytes_hex": "3a0a41",
+    "text": ":\nA"
+  },
+  "591": {
+    "bytes_hex": "6c696b6520",
+    "text": "like "
+  },
+  "592": {
+    "bytes_hex": "63616e",
+    "text": "can"
+  },
+  "593": {
+    "bytes_hex": "6967",
+    "text": "ig"
+  },
+  "594": {
+    "bytes_hex": "790a",
+    "text": "y\n"
+  },
+  "595": {
+    "bytes_hex": "75706f6e",
+    "text": "upon"
+  },
+  "596": {
+    "bytes_hex": "6520746f20",
+    "text": "e to "
+  },
+  "597": {
+    "bytes_hex": "6f756768",
+    "text": "ough"
+  },
+  "598": {
+    "bytes_hex": "6f757420",
+    "text": "out "
+  },
+  "599": {
+    "bytes_hex": "6f757220",
+    "text": "our "
+  },
+  "600": {
+    "bytes_hex": "3b0a416e6420",
+    "text": ";\nAnd "
+  },
+  "601": {
+    "bytes_hex": "6d65",
+    "text": "me"
+  },
+  "602": {
+    "bytes_hex": "3a0a5468",
+    "text": ":\nTh"
+  },
+  "603": {
+    "bytes_hex": "6c657420",
+    "text": "let "
+  },
+  "604": {
+    "bytes_hex": "77617320",
+    "text": "was "
+  },
+  "605": {
+    "bytes_hex": "657276",
+    "text": "erv"
+  },
+  "606": {
+    "bytes_hex": "20736861",
+    "text": " sha"
+  },
+  "607": {
+    "bytes_hex": "6c6966",
+    "text": "lif"
+  },
+  "608": {
+    "bytes_hex": "6972737420",
+    "text": "irst "
+  },
+  "609": {
+    "bytes_hex": "524943",
+    "text": "RIC"
+  },
+  "610": {
+    "bytes_hex": "686561",
+    "text": "hea"
+  },
+  "611": {
+    "bytes_hex": "7768617420",
+    "text": "what "
+  },
+  "612": {
+    "bytes_hex": "52494348",
+    "text": "RICH"
+  },
+  "613": {
+    "bytes_hex": "706572",
+    "text": "per"
+  },
+  "614": {
+    "bytes_hex": "3a0a49",
+    "text": ":\nI"
+  },
+  "615": {
+    "bytes_hex": "206f6620",
+    "text": " of "
+  },
+  "616": {
+    "bytes_hex": "4455",
+    "text": "DU"
+  },
+  "617": {
+    "bytes_hex": "44554b",
+    "text": "DUK"
+  },
+  "618": {
+    "bytes_hex": "44554b4520",
+    "text": "DUKE "
+  },
+  "619": {
+    "bytes_hex": "4f4e",
+    "text": "ON"
+  },
+  "620": {
+    "bytes_hex": "756d",
+    "text": "um"
+  },
+  "621": {
+    "bytes_hex": "2c0a5768",
+    "text": ",\nWh"
+  },
+  "622": {
+    "bytes_hex": "3a0a53",
+    "text": ":\nS"
+  },
+  "623": {
+    "bytes_hex": "206265",
+    "text": " be"
+  },
+  "624": {
+    "bytes_hex": "4861",
+    "text": "Ha"
+  },
+  "625": {
+    "bytes_hex": "696420",
+    "text": "id "
+  },
+  "626": {
+    "bytes_hex": "776172",
+    "text": "war"
+  },
+  "627": {
+    "bytes_hex": "3a0a4e",
+    "text": ":\nN"
+  },
+  "628": {
+    "bytes_hex": "7468656d",
+    "text": "them"
+  },
+  "629": {
+    "bytes_hex": "554c",
+    "text": "UL"
+  },
+  "630": {
+    "bytes_hex": "61792c20",
+    "text": "ay, "
+  },
+  "631": {
+    "bytes_hex": "2062757420",
+    "text": " but "
+  },
+  "632": {
+    "bytes_hex": "49206861766520",
+    "text": "I have "
+  },
+  "633": {
+    "bytes_hex": "736f",
+    "text": "so"
+  },
+  "634": {
+    "bytes_hex": "74696d",
+    "text": "tim"
+  },
+  "635": {
+    "bytes_hex": "77656c6c",
+    "text": "well"
+  },
+  "636": {
+    "bytes_hex": "54494f3a0a",
+    "text": "TIO:\n"
+  },
+  "637": {
+    "bytes_hex": "69636b",
+    "text": "ick"
+  },
+  "638": {
+    "bytes_hex": "6f7220",
+    "text": "or "
+  },
+  "639": {
+    "bytes_hex": "2e0a0a4b494e4720",
+    "text": ".\n\nKING "
+  },
+  "640": {
+    "bytes_hex": "66756c",
+    "text": "ful"
+  },
+  "641": {
+    "bytes_hex": "3f20",
+    "text": "? "
+  },
+  "642": {
+    "bytes_hex": "6f64",
+    "text": "od"
+  },
+  "643": {
+    "bytes_hex": "656e6420",
+    "text": "end "
+  },
+  "644": {
+    "bytes_hex": "6579",
+    "text": "ey"
+  },
+  "645": {
+    "bytes_hex": "616e74",
+    "text": "ant"
+  },
+  "646": {
+    "bytes_hex": "686174",
+    "text": "hat"
+  },
+  "647": {
+    "bytes_hex": "7061",
+    "text": "pa"
+  },
+  "648": {
+    "bytes_hex": "616e67",
+    "text": "ang"
+  },
+  "649": {
+    "bytes_hex": "747275",
+    "text": "tru"
+  },
+  "650": {
+    "bytes_hex": "6f6c6420",
+    "text": "old "
+  },
+  "651": {
+    "bytes_hex": "68616420",
+    "text": "had "
+  },
+  "652": {
+    "bytes_hex": "69676874",
+    "text": "ight"
+  },
+  "653": {
+    "bytes_hex": "7474",
+    "text": "tt"
+  },
+  "654": {
+    "bytes_hex": "626c6520",
+    "text": "ble "
+  },
+  "655": {
+    "bytes_hex": "74686f7520",
+    "text": "thou "
+  },
+  "656": {
+    "bytes_hex": "62726f",
+    "text": "bro"
+  },
+  "657": {
+    "bytes_hex": "6c6f72",
+    "text": "lor"
+  },
+  "658": {
+    "bytes_hex": "666f726520",
+    "text": "fore "
+  },
+  "659": {
+    "bytes_hex": "7070",
+    "text": "pp"
+  },
+  "660": {
+    "bytes_hex": "4142",
+    "text": "AB"
+  },
+  "661": {
+    "bytes_hex": "2e0a0a53",
+    "text": ".\n\nS"
+  },
+  "662": {
+    "bytes_hex": "626c",
+    "text": "bl"
+  },
+  "663": {
+    "bytes_hex": "6f736520",
+    "text": "ose "
+  },
+  "664": {
+    "bytes_hex": "65736520",
+    "text": "ese "
+  },
+  "665": {
+    "bytes_hex": "2e0a0a4c",
+    "text": ".\n\nL"
+  },
+  "666": {
+    "bytes_hex": "746f2074686520",
+    "text": "to the "
+  },
+  "667": {
+    "bytes_hex": "6f6d65",
+    "text": "ome"
+  },
+  "668": {
+    "bytes_hex": "7368616c6c",
+    "text": "shall"
+  },
+  "669": {
+    "bytes_hex": "77696c6c20",
+    "text": "will "
+  },
+  "670": {
+    "bytes_hex": "65732c20",
+    "text": "es, "
+  },
+  "671": {
+    "bytes_hex": "207368",
+    "text": " sh"
+  },
+  "672": {
+    "bytes_hex": "20617320",
+    "text": " as "
+  },
+  "673": {
+    "bytes_hex": "7468657920",
+    "text": "they "
+  },
+  "674": {
+    "bytes_hex": "6d6f726520",
+    "text": "more "
+  },
+  "675": {
+    "bytes_hex": "494e43",
+    "text": "INC"
+  },
+  "676": {
+    "bytes_hex": "6465617468",
+    "text": "death"
+  },
+  "677": {
+    "bytes_hex": "57697468",
+    "text": "With"
+  },
+  "678": {
+    "bytes_hex": "206d6520",
+    "text": " me "
+  },
+  "679": {
+    "bytes_hex": "496e",
+    "text": "In"
+  },
+  "680": {
+    "bytes_hex": "656e636520",
+    "text": "ence "
+  },
+  "681": {
+    "bytes_hex": "696e64",
+    "text": "ind"
+  },
+  "682": {
+    "bytes_hex": "696e2074686520",
+    "text": "in the "
+  },
+  "683": {
+    "bytes_hex": "4f2c20",
+    "text": "O, "
+  },
+  "684": {
+    "bytes_hex": "7765726520",
+    "text": "were "
+  },
+  "685": {
+    "bytes_hex": "646f",
+    "text": "do"
+  },
+  "686": {
+    "bytes_hex": "6578",
+    "text": "ex"
+  },
+  "687": {
+    "bytes_hex": "667269",
+    "text": "fri"
+  },
+  "688": {
+    "bytes_hex": "4c4f",
+    "text": "LO"
+  },
+  "689": {
+    "bytes_hex": "727920",
+    "text": "ry "
+  },
+  "690": {
+    "bytes_hex": "415244204949",
+    "text": "ARD II"
+  },
+  "691": {
+    "bytes_hex": "52494348415244204949",
+    "text": "RICHARD II"
+  },
+  "692": {
+    "bytes_hex": "544552",
+    "text": "TER"
+  },
+  "693": {
+    "bytes_hex": "2e0a0a4d",
+    "text": ".\n\nM"
+  },
+  "694": {
+    "bytes_hex": "20616c6c",
+    "text": " all"
+  },
+  "695": {
+    "bytes_hex": "3b20616e6420",
+    "text": "; and "
+  },
+  "696": {
+    "bytes_hex": "4920616d",
+    "text": "I am"
+  },
+  "697": {
+    "bytes_hex": "706172",
+    "text": "par"
+  },
+  "698": {
+    "bytes_hex": "73746572",
+    "text": "ster"
+  },
+  "699": {
+    "bytes_hex": "656e6365",
+    "text": "ence"
+  },
+  "700": {
+    "bytes_hex": "6c6f76",
+    "text": "lov"
+  },
+  "701": {
+    "bytes_hex": "466972737420",
+    "text": "First "
+  },
+  "702": {
+    "bytes_hex": "4f66",
+    "text": "Of"
+  },
+  "703": {
+    "bytes_hex": "6576",
+    "text": "ev"
+  },
+  "704": {
+    "bytes_hex": "6f7720",
+    "text": "ow "
+  },
+  "705": {
+    "bytes_hex": "5768617420",
+    "text": "What "
+  },
+  "706": {
+    "bytes_hex": "414e",
+    "text": "AN"
+  },
+  "707": {
+    "bytes_hex": "747320",
+    "text": "ts "
+  },
+  "708": {
+    "bytes_hex": "474c4f",
+    "text": "GLO"
+  },
+  "709": {
+    "bytes_hex": "642c0a",
+    "text": "d,\n"
+  },
+  "710": {
+    "bytes_hex": "55434553",
+    "text": "UCES"
+  },
+  "711": {
+    "bytes_hex": "474c4f55434553",
+    "text": "GLOUCES"
+  },
+  "712": {
+    "bytes_hex": "474c4f55434553544552",
+    "text": "GLOUCESTER"
+  },
+  "713": {
+    "bytes_hex": "2e0a0a50",
+    "text": ".\n\nP"
+  },
+  "714": {
+    "bytes_hex": "0a546f20",
+    "text": "\nTo "
+  },
+  "715": {
+    "bytes_hex": "20686572",
+    "text": " her"
+  },
+  "716": {
+    "bytes_hex": "45454e",
+    "text": "EEN"
+  },
+  "717": {
+    "bytes_hex": "677261",
+    "text": "gra"
+  },
+  "718": {
+    "bytes_hex": "656e2c20",
+    "text": "en, "
+  },
+  "719": {
+    "bytes_hex": "7665727920",
+    "text": "very "
+  },
+  "720": {
+    "bytes_hex": "6765",
+    "text": "ge"
+  },
+  "721": {
+    "bytes_hex": "69676e",
+    "text": "ign"
+  },
+  "722": {
+    "bytes_hex": "206120",
+    "text": " a "
+  },
+  "723": {
+    "bytes_hex": "766f",
+    "text": "vo"
+  },
+  "724": {
+    "bytes_hex": "206d65",
+    "text": " me"
+  },
+  "725": {
+    "bytes_hex": "67687420",
+    "text": "ght "
+  },
+  "726": {
+    "bytes_hex": "6175",
+    "text": "au"
+  },
+  "727": {
+    "bytes_hex": "63652c20",
+    "text": "ce, "
+  },
+  "728": {
+    "bytes_hex": "616e7920",
+    "text": "any "
+  },
+  "729": {
+    "bytes_hex": "6967687420",
+    "text": "ight "
+  },
+  "730": {
+    "bytes_hex": "77696c6c",
+    "text": "will"
+  },
+  "731": {
+    "bytes_hex": "6f6e6f7572",
+    "text": "onour"
+  },
+  "732": {
+    "bytes_hex": "666174686572",
+    "text": "father"
+  },
+  "733": {
+    "bytes_hex": "5155",
+    "text": "QU"
+  },
+  "734": {
+    "bytes_hex": "7468656972",
+    "text": "their"
+  },
+  "735": {
+    "bytes_hex": "6d616b6520",
+    "text": "make "
+  },
+  "736": {
+    "bytes_hex": "4c414e",
+    "text": "LAN"
+  },
+  "737": {
+    "bytes_hex": "207468656972",
+    "text": " their"
+  },
+  "738": {
+    "bytes_hex": "6c6f6f6b",
+    "text": "look"
+  },
+  "739": {
+    "bytes_hex": "49276c6c20",
+    "text": "I'll "
+  },
+  "740": {
+    "bytes_hex": "515545454e",
+    "text": "QUEEN"
+  },
+  "741": {
+    "bytes_hex": "4620",
+    "text": "F "
+  },
+  "742": {
+    "bytes_hex": "4f4620",
+    "text": "OF "
+  },
+  "743": {
+    "bytes_hex": "776f756c6420",
+    "text": "would "
+  },
+  "744": {
+    "bytes_hex": "79657420",
+    "text": "yet "
+  },
+  "745": {
+    "bytes_hex": "454e54494f3a0a",
+    "text": "ENTIO:\n"
+  },
+  "746": {
+    "bytes_hex": "207768617420",
+    "text": " what "
+  },
+  "747": {
+    "bytes_hex": "6566",
+    "text": "ef"
+  },
+  "748": {
+    "bytes_hex": "4252",
+    "text": "BR"
+  },
+  "749": {
+    "bytes_hex": "74696f6e",
+    "text": "tion"
+  },
+  "750": {
+    "bytes_hex": "7468657220",
+    "text": "ther "
+  },
+  "751": {
+    "bytes_hex": "7769746820",
+    "text": "with "
+  },
+  "752": {
+    "bytes_hex": "66616972",
+    "text": "fair"
+  },
+  "753": {
+    "bytes_hex": "414d",
+    "text": "AM"
+  },
+  "754": {
+    "bytes_hex": "7373",
+    "text": "ss"
+  },
+  "755": {
+    "bytes_hex": "6e6577",
+    "text": "new"
+  },
+  "756": {
+    "bytes_hex": "656564",
+    "text": "eed"
+  },
+  "757": {
+    "bytes_hex": "48454e",
+    "text": "HEN"
+  },
+  "758": {
+    "bytes_hex": "6f662074686520",
+    "text": "of the "
+  },
+  "759": {
+    "bytes_hex": "4d6172",
+    "text": "Mar"
+  },
+  "760": {
+    "bytes_hex": "65277320",
+    "text": "e's "
+  },
+  "761": {
+    "bytes_hex": "7768696368",
+    "text": "which"
+  },
+  "762": {
+    "bytes_hex": "6d6164",
+    "text": "mad"
+  },
+  "763": {
+    "bytes_hex": "4966",
+    "text": "If"
+  },
+  "764": {
+    "bytes_hex": "61726d",
+    "text": "arm"
+  },
+  "765": {
+    "bytes_hex": "726f776e",
+    "text": "rown"
+  },
+  "766": {
+    "bytes_hex": "4953",
+    "text": "IS"
+  },
+  "767": {
+    "bytes_hex": "207468656d",
+    "text": " them"
+  },
+  "768": {
+    "bytes_hex": "20776520",
+    "text": " we "
+  },
+  "769": {
+    "bytes_hex": "525920",
+    "text": "RY "
+  },
+  "770": {
+    "bytes_hex": "74656420",
+    "text": "ted "
+  },
+  "771": {
+    "bytes_hex": "48454e525920",
+    "text": "HENRY "
+  },
+  "772": {
+    "bytes_hex": "75726520",
+    "text": "ure "
+  },
+  "773": {
+    "bytes_hex": "6c6f766520",
+    "text": "love "
+  },
+  "774": {
+    "bytes_hex": "6163",
+    "text": "ac"
+  },
+  "775": {
+    "bytes_hex": "7973656c66",
+    "text": "yself"
+  },
+  "776": {
+    "bytes_hex": "2c206d7920",
+    "text": ", my "
+  },
+  "777": {
+    "bytes_hex": "436f6d",
+    "text": "Com"
+  },
+  "778": {
+    "bytes_hex": "6177",
+    "text": "aw"
+  },
+  "779": {
+    "bytes_hex": "75726e",
+    "text": "urn"
+  },
+  "780": {
+    "bytes_hex": "656c6c20",
+    "text": "ell "
+  },
+  "781": {
+    "bytes_hex": "696e6420",
+    "text": "ind "
+  },
+  "782": {
+    "bytes_hex": "4f5249",
+    "text": "ORI"
+  },
+  "783": {
+    "bytes_hex": "6976",
+    "text": "iv"
+  },
+  "784": {
+    "bytes_hex": "20736f20",
+    "text": " so "
+  },
+  "785": {
+    "bytes_hex": "64696420",
+    "text": "did "
+  },
+  "786": {
+    "bytes_hex": "56494e43",
+    "text": "VINC"
+  },
+  "787": {
+    "bytes_hex": "6f6666",
+    "text": "off"
+  },
+  "788": {
+    "bytes_hex": "44554b452056494e43",
+    "text": "DUKE VINC"
+  },
+  "789": {
+    "bytes_hex": "44554b452056494e43454e54494f3a0a",
+    "text": "DUKE VINCENTIO:\n"
+  },
+  "790": {
+    "bytes_hex": "7468656520",
+    "text": "thee "
+  },
+  "791": {
+    "bytes_hex": "515545454e20",
+    "text": "QUEEN "
+  },
+  "792": {
+    "bytes_hex": "45533a0a",
+    "text": "ES:\n"
+  },
+  "793": {
+    "bytes_hex": "476f",
+    "text": "Go"
+  },
+  "794": {
+    "bytes_hex": "7320616e6420",
+    "text": "s and "
+  },
+  "795": {
+    "bytes_hex": "3a0a5768",
+    "text": ":\nWh"
+  },
+  "796": {
+    "bytes_hex": "65657420",
+    "text": "eet "
+  },
+  "797": {
+    "bytes_hex": "75727365",
+    "text": "urse"
+  },
+  "798": {
+    "bytes_hex": "706c61",
+    "text": "pla"
+  },
+  "799": {
+    "bytes_hex": "676874",
+    "text": "ght"
+  },
+  "800": {
+    "bytes_hex": "594f52",
+    "text": "YOR"
+  },
+  "801": {
+    "bytes_hex": "7368616c6c20",
+    "text": "shall "
+  },
+  "802": {
+    "bytes_hex": "594f524b",
+    "text": "YORK"
+  },
+  "803": {
+    "bytes_hex": "6e67",
+    "text": "ng"
+  },
+  "804": {
+    "bytes_hex": "7468616e",
+    "text": "than"
+  },
+  "805": {
+    "bytes_hex": "616761696e",
+    "text": "again"
+  },
+  "806": {
+    "bytes_hex": "20796f7572",
+    "text": " your"
+  },
+  "807": {
+    "bytes_hex": "646973",
+    "text": "dis"
+  },
+  "808": {
+    "bytes_hex": "6769766520",
+    "text": "give "
+  },
+  "809": {
+    "bytes_hex": "74616b6520",
+    "text": "take "
+  },
+  "810": {
+    "bytes_hex": "494e4955533a0a",
+    "text": "INIUS:\n"
+  },
+  "811": {
+    "bytes_hex": "616b",
+    "text": "ak"
+  },
+  "812": {
+    "bytes_hex": "207370",
+    "text": " sp"
+  },
+  "813": {
+    "bytes_hex": "676520",
+    "text": "ge "
+  },
+  "814": {
+    "bytes_hex": "6f74686572",
+    "text": "other"
+  },
+  "815": {
+    "bytes_hex": "676f",
+    "text": "go"
+  },
+  "816": {
+    "bytes_hex": "73696e",
+    "text": "sin"
+  },
+  "817": {
+    "bytes_hex": "4155",
+    "text": "AU"
+  },
+  "818": {
+    "bytes_hex": "6475",
+    "text": "du"
+  },
+  "819": {
+    "bytes_hex": "697a",
+    "text": "iz"
+  },
+  "820": {
+    "bytes_hex": "6f726520",
+    "text": "ore "
+  },
+  "821": {
+    "bytes_hex": "6a6f",
+    "text": "jo"
+  },
+  "822": {
+    "bytes_hex": "792c0a",
+    "text": "y,\n"
+  },
+  "823": {
+    "bytes_hex": "6c6976",
+    "text": "liv"
+  },
+  "824": {
+    "bytes_hex": "6174696f6e",
+    "text": "ation"
+  },
+  "825": {
+    "bytes_hex": "4341",
+    "text": "CA"
+  },
+  "826": {
+    "bytes_hex": "4457",
+    "text": "DW"
+  },
+  "827": {
+    "bytes_hex": "454457",
+    "text": "EDW"
+  },
+  "828": {
+    "bytes_hex": "636f756e",
+    "text": "coun"
+  },
+  "829": {
+    "bytes_hex": "646573",
+    "text": "des"
+  },
+  "830": {
+    "bytes_hex": "636f6d6520",
+    "text": "come "
+  },
+  "831": {
+    "bytes_hex": "6f776572",
+    "text": "ower"
+  },
+  "832": {
+    "bytes_hex": "626572",
+    "text": "ber"
+  },
+  "833": {
+    "bytes_hex": "6f27",
+    "text": "o'"
+  },
+  "834": {
+    "bytes_hex": "7468696e67",
+    "text": "thing"
+  },
+  "835": {
+    "bytes_hex": "6f6e65",
+    "text": "one"
+  },
+  "836": {
+    "bytes_hex": "2068656172",
+    "text": " hear"
+  },
+  "837": {
+    "bytes_hex": "6e6f74",
+    "text": "not"
+  },
+  "838": {
+    "bytes_hex": "45543a0a",
+    "text": "ET:\n"
+  },
+  "839": {
+    "bytes_hex": "61727420",
+    "text": "art "
+  },
+  "840": {
+    "bytes_hex": "73686520",
+    "text": "she "
+  },
+  "841": {
+    "bytes_hex": "616c6c20",
+    "text": "all "
+  },
+  "842": {
+    "bytes_hex": "4f72",
+    "text": "Or"
+  },
+  "843": {
+    "bytes_hex": "2774697320",
+    "text": "'tis "
+  },
+  "844": {
+    "bytes_hex": "0a416e6420",
+    "text": "\nAnd "
+  },
+  "845": {
+    "bytes_hex": "757374",
+    "text": "ust"
+  },
+  "846": {
+    "bytes_hex": "656e746c65",
+    "text": "entle"
+  },
+  "847": {
+    "bytes_hex": "697374",
+    "text": "ist"
+  },
+  "848": {
+    "bytes_hex": "737065616b",
+    "text": "speak"
+  },
+  "849": {
+    "bytes_hex": "486520",
+    "text": "He "
+  },
+  "850": {
+    "bytes_hex": "4564",
+    "text": "Ed"
+  },
+  "851": {
+    "bytes_hex": "7669",
+    "text": "vi"
+  },
+  "852": {
+    "bytes_hex": "20697320",
+    "text": " is "
+  },
+  "853": {
+    "bytes_hex": "3a0a54686520",
+    "text": ":\nThe "
+  },
+  "854": {
+    "bytes_hex": "636f6e6420",
+    "text": "cond "
+  },
+  "855": {
+    "bytes_hex": "6f726e",
+    "text": "orn"
+  },
+  "856": {
+    "bytes_hex": "6f726420",
+    "text": "ord "
+  },
+  "857": {
+    "bytes_hex": "206e6f7420",
+    "text": " not "
+  },
+  "858": {
+    "bytes_hex": "20697420",
+    "text": " it "
+  },
+  "859": {
+    "bytes_hex": "6d6172",
+    "text": "mar"
+  },
+  "860": {
+    "bytes_hex": "732e0a0a",
+    "text": "s.\n\n"
+  },
+  "861": {
+    "bytes_hex": "3a0a416e6420",
+    "text": ":\nAnd "
+  },
+  "862": {
+    "bytes_hex": "7369722c20",
+    "text": "sir, "
+  },
+  "863": {
+    "bytes_hex": "454f3a0a",
+    "text": "EO:\n"
+  },
+  "864": {
+    "bytes_hex": "524f4d",
+    "text": "ROM"
+  },
+  "865": {
+    "bytes_hex": "6d756368",
+    "text": "much"
+  },
+  "866": {
+    "bytes_hex": "7477",
+    "text": "tw"
+  },
+  "867": {
+    "bytes_hex": "6d617920",
+    "text": "may "
+  },
+  "868": {
+    "bytes_hex": "524f4d454f3a0a",
+    "text": "ROMEO:\n"
+  },
+  "869": {
+    "bytes_hex": "454e454e",
+    "text": "ENEN"
+  },
+  "870": {
+    "bytes_hex": "73686f756c6420",
+    "text": "should "
+  },
+  "871": {
+    "bytes_hex": "454e454e4955533a0a",
+    "text": "ENENIUS:\n"
+  },
+  "872": {
+    "bytes_hex": "20666f72",
+    "text": " for"
+  },
+  "873": {
+    "bytes_hex": "6261",
+    "text": "ba"
+  },
+  "874": {
+    "bytes_hex": "6669",
+    "text": "fi"
+  },
+  "875": {
+    "bytes_hex": "68657220",
+    "text": "her "
+  },
+  "876": {
+    "bytes_hex": "65730a",
+    "text": "es\n"
+  },
+  "877": {
+    "bytes_hex": "6e6f626c6520",
+    "text": "noble "
+  },
+  "878": {
+    "bytes_hex": "5468697320",
+    "text": "This "
+  },
+  "879": {
+    "bytes_hex": "2764",
+    "text": "'d"
+  },
+  "880": {
+    "bytes_hex": "626f",
+    "text": "bo"
+  },
+  "881": {
+    "bytes_hex": "66656172",
+    "text": "fear"
+  },
+  "882": {
+    "bytes_hex": "6c616e64",
+    "text": "land"
+  },
+  "883": {
+    "bytes_hex": "6c65737320",
+    "text": "less "
+  },
+  "884": {
+    "bytes_hex": "2c0a53",
+    "text": ",\nS"
+  },
+  "885": {
+    "bytes_hex": "20686561",
+    "text": " hea"
+  },
+  "886": {
+    "bytes_hex": "717565",
+    "text": "que"
+  },
+  "887": {
+    "bytes_hex": "6527",
+    "text": "e'"
+  },
+  "888": {
+    "bytes_hex": "6761696e",
+    "text": "gain"
+  },
+  "889": {
+    "bytes_hex": "6f737420",
+    "text": "ost "
+  },
+  "890": {
+    "bytes_hex": "61746520",
+    "text": "ate "
+  },
+  "891": {
+    "bytes_hex": "2c2d2d",
+    "text": ",--"
+  },
+  "892": {
+    "bytes_hex": "207468616e",
+    "text": " than"
+  },
+  "893": {
+    "bytes_hex": "7265617420",
+    "text": "reat "
+  },
+  "894": {
+    "bytes_hex": "736f6d6520",
+    "text": "some "
+  },
+  "895": {
+    "bytes_hex": "6f756e64",
+    "text": "ound"
+  },
+  "896": {
+    "bytes_hex": "497320",
+    "text": "Is "
+  },
+  "897": {
+    "bytes_hex": "6f6f6b",
+    "text": "ook"
+  },
+  "898": {
+    "bytes_hex": "20636f6d",
+    "text": " com"
+  },
+  "899": {
+    "bytes_hex": "427920",
+    "text": "By "
+  },
+  "900": {
+    "bytes_hex": "526f6d65",
+    "text": "Rome"
+  },
+  "901": {
+    "bytes_hex": "65636f6e6420",
+    "text": "econd "
+  },
+  "902": {
+    "bytes_hex": "6d75737420",
+    "text": "must "
+  },
+  "903": {
+    "bytes_hex": "3b0a466f72",
+    "text": ";\nFor"
+  },
+  "904": {
+    "bytes_hex": "6d6f737420",
+    "text": "most "
+  },
+  "905": {
+    "bytes_hex": "707261",
+    "text": "pra"
+  },
+  "906": {
+    "bytes_hex": "617265",
+    "text": "are"
+  },
+  "907": {
+    "bytes_hex": "73656420",
+    "text": "sed "
+  },
+  "908": {
+    "bytes_hex": "4f4e54",
+    "text": "ONT"
+  },
+  "909": {
+    "bytes_hex": "616e7420",
+    "text": "ant "
+  },
+  "910": {
+    "bytes_hex": "2c0a5468617420",
+    "text": ",\nThat "
+  },
+  "911": {
+    "bytes_hex": "54686f75",
+    "text": "Thou"
+  },
+  "912": {
+    "bytes_hex": "6c6f72642c20",
+    "text": "lord, "
+  },
+  "913": {
+    "bytes_hex": "4f4c414e",
+    "text": "OLAN"
+  },
+  "914": {
+    "bytes_hex": "70726573",
+    "text": "pres"
+  },
+  "915": {
+    "bytes_hex": "4f52494f4c414e",
+    "text": "ORIOLAN"
+  },
+  "916": {
+    "bytes_hex": "6170",
+    "text": "ap"
+  },
+  "917": {
+    "bytes_hex": "4f52494f4c414e55533a0a",
+    "text": "ORIOLANUS:\n"
+  },
+  "918": {
+    "bytes_hex": "49206d",
+    "text": "I m"
+  },
+  "919": {
+    "bytes_hex": "7468696e6b",
+    "text": "think"
+  },
+  "920": {
+    "bytes_hex": "2c0a546f20",
+    "text": ",\nTo "
+  },
+  "921": {
+    "bytes_hex": "5768696368",
+    "text": "Which"
+  },
+  "922": {
+    "bytes_hex": "2754",
+    "text": "'T"
+  },
+  "923": {
+    "bytes_hex": "75736520",
+    "text": "use "
+  },
+  "924": {
+    "bytes_hex": "2e0a0a4b494e472052494348415244204949",
+    "text": ".\n\nKING RICHARD II"
+  },
+  "925": {
+    "bytes_hex": "204920",
+    "text": " I "
+  },
+  "926": {
+    "bytes_hex": "27737420",
+    "text": "'st "
+  },
+  "927": {
+    "bytes_hex": "6c6f6e67",
+    "text": "long"
+  },
+  "928": {
+    "bytes_hex": "6d656e74",
+    "text": "ment"
+  },
+  "929": {
+    "bytes_hex": "206d616e",
+    "text": " man"
+  },
+  "930": {
+    "bytes_hex": "6974686572",
+    "text": "ither"
+  },
+  "931": {
+    "bytes_hex": "6166",
+    "text": "af"
+  },
+  "932": {
+    "bytes_hex": "707265",
+    "text": "pre"
+  },
+  "933": {
+    "bytes_hex": "3a0a4d7920",
+    "text": ":\nMy "
+  },
+  "934": {
+    "bytes_hex": "20627920",
+    "text": " by "
+  },
+  "935": {
+    "bytes_hex": "667269656e64",
+    "text": "friend"
+  },
+  "936": {
+    "bytes_hex": "52696368",
+    "text": "Rich"
+  },
+  "937": {
+    "bytes_hex": "666c",
+    "text": "fl"
+  },
+  "938": {
+    "bytes_hex": "7468656e",
+    "text": "then"
+  },
+  "939": {
+    "bytes_hex": "476f6420",
+    "text": "God "
+  },
+  "940": {
+    "bytes_hex": "647920",
+    "text": "dy "
+  },
+  "941": {
+    "bytes_hex": "6570",
+    "text": "ep"
+  },
+  "942": {
+    "bytes_hex": "6f7420",
+    "text": "ot "
+  },
+  "943": {
+    "bytes_hex": "7065",
+    "text": "pe"
+  },
+  "944": {
+    "bytes_hex": "7769636b",
+    "text": "wick"
+  },
+  "945": {
+    "bytes_hex": "73206f66",
+    "text": "s of"
+  },
+  "946": {
+    "bytes_hex": "6775",
+    "text": "gu"
+  },
+  "947": {
+    "bytes_hex": "7320746f20",
+    "text": "s to "
+  },
+  "948": {
+    "bytes_hex": "796f752c20",
+    "text": "you, "
+  },
+  "949": {
+    "bytes_hex": "6974697a",
+    "text": "itiz"
+  },
+  "950": {
+    "bytes_hex": "6974697a656e",
+    "text": "itizen"
+  },
+  "951": {
+    "bytes_hex": "6970",
+    "text": "ip"
+  },
+  "952": {
+    "bytes_hex": "6f6c6c",
+    "text": "oll"
+  },
+  "953": {
+    "bytes_hex": "7363",
+    "text": "sc"
+  },
+  "954": {
+    "bytes_hex": "61726420",
+    "text": "ard "
+  },
+  "955": {
+    "bytes_hex": "63616e6e6f7420",
+    "text": "cannot "
+  },
+  "956": {
+    "bytes_hex": "676f20",
+    "text": "go "
+  },
+  "957": {
+    "bytes_hex": "6f6e20",
+    "text": "on "
+  },
+  "958": {
+    "bytes_hex": "0a54686520",
+    "text": "\nThe "
+  },
+  "959": {
+    "bytes_hex": "6865726520",
+    "text": "here "
+  },
+  "960": {
+    "bytes_hex": "726f6e67",
+    "text": "rong"
+  },
+  "961": {
+    "bytes_hex": "746f6f20",
+    "text": "too "
+  },
+  "962": {
+    "bytes_hex": "726574",
+    "text": "ret"
+  },
+  "963": {
+    "bytes_hex": "6f6c64",
+    "text": "old"
+  },
+  "964": {
+    "bytes_hex": "65616c",
+    "text": "eal"
+  },
+  "965": {
+    "bytes_hex": "436f6d652c20",
+    "text": "Come, "
+  },
+  "966": {
+    "bytes_hex": "0a41",
+    "text": "\nA"
+  },
+  "967": {
+    "bytes_hex": "616e642c20",
+    "text": "and, "
+  },
+  "968": {
+    "bytes_hex": "646179",
+    "text": "day"
+  },
+  "969": {
+    "bytes_hex": "74656c6c",
+    "text": "tell"
+  },
+  "970": {
+    "bytes_hex": "73206f6620",
+    "text": "s of "
+  },
+  "971": {
+    "bytes_hex": "3a0a4920",
+    "text": ":\nI "
+  },
+  "972": {
+    "bytes_hex": "61727769636b",
+    "text": "arwick"
+  },
+  "973": {
+    "bytes_hex": "20617420",
+    "text": " at "
+  },
+  "974": {
+    "bytes_hex": "20677261",
+    "text": " gra"
+  },
+  "975": {
+    "bytes_hex": "2e0a0a466972737420",
+    "text": ".\n\nFirst "
+  },
+  "976": {
+    "bytes_hex": "686f77",
+    "text": "how"
+  },
+  "977": {
+    "bytes_hex": "74686174",
+    "text": "that"
+  },
+  "978": {
+    "bytes_hex": "652c20616e6420",
+    "text": "e, and "
+  },
+  "979": {
+    "bytes_hex": "6f756e6420",
+    "text": "ound "
+  },
+  "980": {
+    "bytes_hex": "6d6f6e",
+    "text": "mon"
+  },
+  "981": {
+    "bytes_hex": "7279",
+    "text": "ry"
+  },
+  "982": {
+    "bytes_hex": "6861742c20",
+    "text": "hat, "
+  },
+  "983": {
+    "bytes_hex": "207468657920",
+    "text": " they "
+  },
+  "984": {
+    "bytes_hex": "4f4620594f524b",
+    "text": "OF YORK"
+  },
+  "985": {
+    "bytes_hex": "73617920",
+    "text": "say "
+  },
+  "986": {
+    "bytes_hex": "2e0a0a42",
+    "text": ".\n\nB"
+  },
+  "987": {
+    "bytes_hex": "69736520",
+    "text": "ise "
+  },
+  "988": {
+    "bytes_hex": "696c64",
+    "text": "ild"
+  },
+  "989": {
+    "bytes_hex": "454c4c41",
+    "text": "ELLA"
+  },
+  "990": {
+    "bytes_hex": "4142454c4c41",
+    "text": "ABELLA"
+  },
+  "991": {
+    "bytes_hex": "49534142454c4c41",
+    "text": "ISABELLA"
+  },
+  "992": {
+    "bytes_hex": "5761727769636b",
+    "text": "Warwick"
+  },
+  "993": {
+    "bytes_hex": "6c6965",
+    "text": "lie"
+  },
+  "994": {
+    "bytes_hex": "554d",
+    "text": "UM"
+  },
+  "995": {
+    "bytes_hex": "2e0a0a44554b452056494e43454e54494f3a0a",
+    "text": ".\n\nDUKE VINCENTIO:\n"
+  },
+  "996": {
+    "bytes_hex": "2077696c6c20",
+    "text": " will "
+  },
+  "997": {
+    "bytes_hex": "73656520",
+    "text": "see "
+  },
+  "998": {
+    "bytes_hex": "596f7572",
+    "text": "Your"
+  },
+  "999": {
+    "bytes_hex": "6e65737320",
+    "text": "ness "
+  },
+  "1000": {
+    "bytes_hex": "65726520697320",
+    "text": "ere is "
+  },
+  "1001": {
+    "bytes_hex": "2066726f6d",
+    "text": " from"
+  },
+  "1002": {
+    "bytes_hex": "454f4e54",
+    "text": "EONT"
+  },
+  "1003": {
+    "bytes_hex": "4a554c",
+    "text": "JUL"
+  },
+  "1004": {
+    "bytes_hex": "4c6f726420",
+    "text": "Lord "
+  },
+  "1005": {
+    "bytes_hex": "454f4e5445533a0a",
+    "text": "EONTES:\n"
+  },
+  "1006": {
+    "bytes_hex": "4a554c49",
+    "text": "JULI"
+  },
+  "1007": {
+    "bytes_hex": "4f6e",
+    "text": "On"
+  },
+  "1008": {
+    "bytes_hex": "556e",
+    "text": "Un"
+  },
+  "1009": {
+    "bytes_hex": "5649",
+    "text": "VI"
+  },
+  "1010": {
+    "bytes_hex": "62656172",
+    "text": "bear"
+  },
+  "1011": {
+    "bytes_hex": "62726561",
+    "text": "brea"
+  },
+  "1012": {
+    "bytes_hex": "6f766572",
+    "text": "over"
+  },
+  "1013": {
+    "bytes_hex": "6e61",
+    "text": "na"
+  },
+  "1014": {
+    "bytes_hex": "746f20626520",
+    "text": "to be "
+  },
+  "1015": {
+    "bytes_hex": "65656420",
+    "text": "eed "
+  },
+  "1016": {
+    "bytes_hex": "6f6e6775",
+    "text": "ongu"
+  },
+  "1017": {
+    "bytes_hex": "445920",
+    "text": "DY "
+  },
+  "1018": {
+    "bytes_hex": "494c",
+    "text": "IL"
+  },
+  "1019": {
+    "bytes_hex": "576520",
+    "text": "We "
+  },
+  "1020": {
+    "bytes_hex": "726f756768",
+    "text": "rough"
+  },
+  "1021": {
+    "bytes_hex": "656e67",
+    "text": "eng"
+  },
+  "1022": {
+    "bytes_hex": "636f6e74",
+    "text": "cont"
+  },
+  "1023": {
+    "bytes_hex": "4c41445920",
+    "text": "LADY "
+  },
+  "1024": {
+    "bytes_hex": "206861",
+    "text": " ha"
+  },
+  "1025": {
+    "bytes_hex": "43453a0a",
+    "text": "CE:\n"
+  },
+  "1026": {
+    "bytes_hex": "564f4c",
+    "text": "VOL"
+  },
+  "1027": {
+    "bytes_hex": "6c6172",
+    "text": "lar"
+  },
+  "1028": {
+    "bytes_hex": "2e0a0a474c4f55434553544552",
+    "text": ".\n\nGLOUCESTER"
+  },
+  "1029": {
+    "bytes_hex": "2068657220",
+    "text": " her "
+  },
+  "1030": {
+    "bytes_hex": "72656d",
+    "text": "rem"
+  },
+  "1031": {
+    "bytes_hex": "454e43453a0a",
+    "text": "ENCE:\n"
+  },
+  "1032": {
+    "bytes_hex": "20636f6e",
+    "text": " con"
+  },
+  "1033": {
+    "bytes_hex": "49276c6c",
+    "text": "I'll"
+  },
+  "1034": {
+    "bytes_hex": "726520",
+    "text": "re "
+  },
+  "1035": {
+    "bytes_hex": "75636b",
+    "text": "uck"
+  },
+  "1036": {
+    "bytes_hex": "6f6d616e",
+    "text": "oman"
+  },
+  "1037": {
+    "bytes_hex": "7572646572",
+    "text": "urder"
+  },
+  "1038": {
+    "bytes_hex": "6173",
+    "text": "as"
+  },
+  "1039": {
+    "bytes_hex": "6577",
+    "text": "ew"
+  },
+  "1040": {
+    "bytes_hex": "6c79",
+    "text": "ly"
+  },
+  "1041": {
+    "bytes_hex": "757265",
+    "text": "ure"
+  },
+  "1042": {
+    "bytes_hex": "6f7274",
+    "text": "ort"
+  },
+  "1043": {
+    "bytes_hex": "61746368",
+    "text": "atch"
+  },
+  "1044": {
+    "bytes_hex": "732c20616e6420",
+    "text": "s, and "
+  },
+  "1045": {
+    "bytes_hex": "706c6561",
+    "text": "plea"
+  },
+  "1046": {
+    "bytes_hex": "747920",
+    "text": "ty "
+  },
+  "1047": {
+    "bytes_hex": "74686565",
+    "text": "thee"
+  },
+  "1048": {
+    "bytes_hex": "65732c0a",
+    "text": "es,\n"
+  },
+  "1049": {
+    "bytes_hex": "69747920",
+    "text": "ity "
+  },
+  "1050": {
+    "bytes_hex": "7468657265",
+    "text": "there"
+  },
+  "1051": {
+    "bytes_hex": "4c657420",
+    "text": "Let "
+  },
+  "1052": {
+    "bytes_hex": "6e69676874",
+    "text": "night"
+  },
+  "1053": {
+    "bytes_hex": "6f726b",
+    "text": "ork"
+  },
+  "1054": {
+    "bytes_hex": "3a0a42",
+    "text": ":\nB"
+  },
+  "1055": {
+    "bytes_hex": "697420697320",
+    "text": "it is "
+  },
+  "1056": {
+    "bytes_hex": "4943494e4955533a0a",
+    "text": "ICINIUS:\n"
+  },
+  "1057": {
+    "bytes_hex": "492077696c6c20",
+    "text": "I will "
+  },
+  "1058": {
+    "bytes_hex": "62726f74686572",
+    "text": "brother"
+  },
+  "1059": {
+    "bytes_hex": "646f7468",
+    "text": "doth"
+  },
+  "1060": {
+    "bytes_hex": "2077696c6c",
+    "text": " will"
+  },
+  "1061": {
+    "bytes_hex": "65640a",
+    "text": "ed\n"
+  },
+  "1062": {
+    "bytes_hex": "207468656520",
+    "text": " thee "
+  },
+  "1063": {
+    "bytes_hex": "7761726420",
+    "text": "ward "
+  },
+  "1064": {
+    "bytes_hex": "652e0a",
+    "text": "e.\n"
+  },
+  "1065": {
+    "bytes_hex": "6d656e",
+    "text": "men"
+  },
+  "1066": {
+    "bytes_hex": "7461696e",
+    "text": "tain"
+  },
+  "1067": {
+    "bytes_hex": "596f7520",
+    "text": "You "
+  },
+  "1068": {
+    "bytes_hex": "74657220",
+    "text": "ter "
+  },
+  "1069": {
+    "bytes_hex": "2073756368",
+    "text": " such"
+  },
+  "1070": {
+    "bytes_hex": "726570",
+    "text": "rep"
+  },
+  "1071": {
+    "bytes_hex": "69736f6e",
+    "text": "ison"
+  },
+  "1072": {
+    "bytes_hex": "7768656e",
+    "text": "when"
+  },
+  "1073": {
+    "bytes_hex": "656e746c656d616e",
+    "text": "entleman"
+  },
+  "1074": {
+    "bytes_hex": "4559",
+    "text": "EY"
+  },
+  "1075": {
+    "bytes_hex": "4d4152",
+    "text": "MAR"
+  },
+  "1076": {
+    "bytes_hex": "612070",
+    "text": "a p"
+  },
+  "1077": {
+    "bytes_hex": "4920776f756c6420",
+    "text": "I would "
+  },
+  "1078": {
+    "bytes_hex": "6c6177",
+    "text": "law"
+  },
+  "1079": {
+    "bytes_hex": "636f7572",
+    "text": "cour"
+  },
+  "1080": {
+    "bytes_hex": "6b656570",
+    "text": "keep"
+  },
+  "1081": {
+    "bytes_hex": "732e0a",
+    "text": "s.\n"
+  },
+  "1082": {
+    "bytes_hex": "75742c20",
+    "text": "ut, "
+  },
+  "1083": {
+    "bytes_hex": "207377",
+    "text": " sw"
+  },
+  "1084": {
+    "bytes_hex": "6174746572",
+    "text": "atter"
+  },
+  "1085": {
+    "bytes_hex": "6c6574",
+    "text": "let"
+  },
+  "1086": {
+    "bytes_hex": "5543494f3a0a",
+    "text": "UCIO:\n"
+  },
+  "1087": {
+    "bytes_hex": "6d61646520",
+    "text": "made "
+  },
+  "1088": {
+    "bytes_hex": "2754697320",
+    "text": "'Tis "
+  },
+  "1089": {
+    "bytes_hex": "0a5468617420",
+    "text": "\nThat "
+  },
+  "1090": {
+    "bytes_hex": "206f6e",
+    "text": " on"
+  },
+  "1091": {
+    "bytes_hex": "6e6f72",
+    "text": "nor"
+  },
+  "1092": {
+    "bytes_hex": "747261",
+    "text": "tra"
+  },
+  "1093": {
+    "bytes_hex": "74756e",
+    "text": "tun"
+  },
+  "1094": {
+    "bytes_hex": "2c207468617420",
+    "text": ", that "
+  },
+  "1095": {
+    "bytes_hex": "20746865736520",
+    "text": " these "
+  },
+  "1096": {
+    "bytes_hex": "6768746572",
+    "text": "ghter"
+  },
+  "1097": {
+    "bytes_hex": "73756368",
+    "text": "such"
+  },
+  "1098": {
+    "bytes_hex": "415244204956",
+    "text": "ARD IV"
+  },
+  "1099": {
+    "bytes_hex": "454457415244204956",
+    "text": "EDWARD IV"
+  },
+  "1100": {
+    "bytes_hex": "436974697a656e",
+    "text": "Citizen"
+  },
+  "1101": {
+    "bytes_hex": "686f75",
+    "text": "hou"
+  },
+  "1102": {
+    "bytes_hex": "207375",
+    "text": " su"
+  },
+  "1103": {
+    "bytes_hex": "646f776e",
+    "text": "down"
+  },
+  "1104": {
+    "bytes_hex": "68616e64",
+    "text": "hand"
+  },
+  "1105": {
+    "bytes_hex": "6f772c20",
+    "text": "ow, "
+  },
+  "1106": {
+    "bytes_hex": "5468616e",
+    "text": "Than"
+  },
+  "1107": {
+    "bytes_hex": "4920646f20",
+    "text": "I do "
+  },
+  "1108": {
+    "bytes_hex": "277420",
+    "text": "'t "
+  },
+  "1109": {
+    "bytes_hex": "413a0a",
+    "text": "A:\n"
+  },
+  "1110": {
+    "bytes_hex": "486f77",
+    "text": "How"
+  },
+  "1111": {
+    "bytes_hex": "596f726b",
+    "text": "York"
+  },
+  "1112": {
+    "bytes_hex": "612062",
+    "text": "a b"
+  },
+  "1113": {
+    "bytes_hex": "636c",
+    "text": "cl"
+  },
+  "1114": {
+    "bytes_hex": "69636520",
+    "text": "ice "
+  },
+  "1115": {
+    "bytes_hex": "207468696e6b",
+    "text": " think"
+  },
+  "1116": {
+    "bytes_hex": "7468652073",
+    "text": "the s"
+  },
+  "1117": {
+    "bytes_hex": "6c697474",
+    "text": "litt"
+  },
+  "1118": {
+    "bytes_hex": "6d79206c6f7264",
+    "text": "my lord"
+  },
+  "1119": {
+    "bytes_hex": "72696566",
+    "text": "rief"
+  },
+  "1120": {
+    "bytes_hex": "3a0a5768617420",
+    "text": ":\nWhat "
+  },
+  "1121": {
+    "bytes_hex": "0a53",
+    "text": "\nS"
+  },
+  "1122": {
+    "bytes_hex": "63616c6c",
+    "text": "call"
+  },
+  "1123": {
+    "bytes_hex": "2073686520",
+    "text": " she "
+  },
+  "1124": {
+    "bytes_hex": "796f75722068",
+    "text": "your h"
+  },
+  "1125": {
+    "bytes_hex": "74686f756768",
+    "text": "though"
+  },
+  "1126": {
+    "bytes_hex": "6f7468657220",
+    "text": "other "
+  },
+  "1127": {
+    "bytes_hex": "495a",
+    "text": "IZ"
+  },
+  "1128": {
+    "bytes_hex": "79616c",
+    "text": "yal"
+  },
+  "1129": {
+    "bytes_hex": "696e672c20",
+    "text": "ing, "
+  },
+  "1130": {
+    "bytes_hex": "6e6f742c20",
+    "text": "not, "
+  },
+  "1131": {
+    "bytes_hex": "416e642c20",
+    "text": "And, "
+  },
+  "1132": {
+    "bytes_hex": "696c6520",
+    "text": "ile "
+  },
+  "1133": {
+    "bytes_hex": "656d70",
+    "text": "emp"
+  },
+  "1134": {
+    "bytes_hex": "455448",
+    "text": "ETH"
+  },
+  "1135": {
+    "bytes_hex": "656374",
+    "text": "ect"
+  },
+  "1136": {
+    "bytes_hex": "454c495a",
+    "text": "ELIZ"
+  },
+  "1137": {
+    "bytes_hex": "7072696e",
+    "text": "prin"
+  },
+  "1138": {
+    "bytes_hex": "4142455448",
+    "text": "ABETH"
+  },
+  "1139": {
+    "bytes_hex": "515545454e20454c495a",
+    "text": "QUEEN ELIZ"
+  },
+  "1140": {
+    "bytes_hex": "515545454e20454c495a4142455448",
+    "text": "QUEEN ELIZABETH"
+  },
+  "1141": {
+    "bytes_hex": "2720",
+    "text": "' "
+  },
+  "1142": {
+    "bytes_hex": "65766572",
+    "text": "ever"
+  },
+  "1143": {
+    "bytes_hex": "657263",
+    "text": "erc"
+  },
+  "1144": {
+    "bytes_hex": "6561727468",
+    "text": "earth"
+  },
+  "1145": {
+    "bytes_hex": "69742c20",
+    "text": "it, "
+  },
+  "1146": {
+    "bytes_hex": "20796f7520",
+    "text": " you "
+  },
+  "1147": {
+    "bytes_hex": "686f",
+    "text": "ho"
+  },
+  "1148": {
+    "bytes_hex": "63686172",
+    "text": "char"
+  },
+  "1149": {
+    "bytes_hex": "65656c",
+    "text": "eel"
+  },
+  "1150": {
+    "bytes_hex": "20746f",
+    "text": " to"
+  },
+  "1151": {
+    "bytes_hex": "686174277320",
+    "text": "hat's "
+  },
+  "1152": {
+    "bytes_hex": "717565656e",
+    "text": "queen"
+  },
+  "1153": {
+    "bytes_hex": "48697320",
+    "text": "His "
+  },
+  "1154": {
+    "bytes_hex": "497420",
+    "text": "It "
+  },
+  "1155": {
+    "bytes_hex": "4e6f72",
+    "text": "Nor"
+  },
+  "1156": {
+    "bytes_hex": "626c65",
+    "text": "ble"
+  },
+  "1157": {
+    "bytes_hex": "7761",
+    "text": "wa"
+  },
+  "1158": {
+    "bytes_hex": "642c20616e6420",
+    "text": "d, and "
+  },
+  "1159": {
+    "bytes_hex": "6c6561766520",
+    "text": "leave "
+  },
+  "1160": {
+    "bytes_hex": "63696f757320",
+    "text": "cious "
+  },
+  "1161": {
+    "bytes_hex": "2e0a0a4d454e454e4955533a0a",
+    "text": ".\n\nMENENIUS:\n"
+  },
+  "1162": {
+    "bytes_hex": "206f7572",
+    "text": " our"
+  },
+  "1163": {
+    "bytes_hex": "48656e",
+    "text": "Hen"
+  },
+  "1164": {
+    "bytes_hex": "5320",
+    "text": "S "
+  },
+  "1165": {
+    "bytes_hex": "61206d",
+    "text": "a m"
+  },
+  "1166": {
+    "bytes_hex": "7469",
+    "text": "ti"
+  },
+  "1167": {
+    "bytes_hex": "747269",
+    "text": "tri"
+  },
+  "1168": {
+    "bytes_hex": "77617264",
+    "text": "ward"
+  },
+  "1169": {
+    "bytes_hex": "207368616c6c20",
+    "text": " shall "
+  },
+  "1170": {
+    "bytes_hex": "5448",
+    "text": "TH"
+  },
+  "1171": {
+    "bytes_hex": "6666",
+    "text": "ff"
+  },
+  "1172": {
+    "bytes_hex": "65727320",
+    "text": "ers "
+  },
+  "1173": {
+    "bytes_hex": "61726b",
+    "text": "ark"
+  },
+  "1174": {
+    "bytes_hex": "6e65766572",
+    "text": "never"
+  },
+  "1175": {
+    "bytes_hex": "6172646f6e",
+    "text": "ardon"
+  },
+  "1176": {
+    "bytes_hex": "574152",
+    "text": "WAR"
+  },
+  "1177": {
+    "bytes_hex": "574943",
+    "text": "WIC"
+  },
+  "1178": {
+    "bytes_hex": "627261",
+    "text": "bra"
+  },
+  "1179": {
+    "bytes_hex": "63726f776e",
+    "text": "crown"
+  },
+  "1180": {
+    "bytes_hex": "736f756c",
+    "text": "soul"
+  },
+  "1181": {
+    "bytes_hex": "776966",
+    "text": "wif"
+  },
+  "1182": {
+    "bytes_hex": "746865726520",
+    "text": "there "
+  },
+  "1183": {
+    "bytes_hex": "666f722074686520",
+    "text": "for the "
+  },
+  "1184": {
+    "bytes_hex": "656c70",
+    "text": "elp"
+  },
+  "1185": {
+    "bytes_hex": "574152574943",
+    "text": "WARWIC"
+  },
+  "1186": {
+    "bytes_hex": "5741525749434b",
+    "text": "WARWICK"
+  },
+  "1187": {
+    "bytes_hex": "5249",
+    "text": "RI"
+  },
+  "1188": {
+    "bytes_hex": "5554",
+    "text": "UT"
+  },
+  "1189": {
+    "bytes_hex": "6e6174",
+    "text": "nat"
+  },
+  "1190": {
+    "bytes_hex": "616e636520",
+    "text": "ance "
+  },
+  "1191": {
+    "bytes_hex": "2074686565",
+    "text": " thee"
+  },
+  "1192": {
+    "bytes_hex": "65656368",
+    "text": "eech"
+  },
+  "1193": {
+    "bytes_hex": "20646f20",
+    "text": " do "
+  },
+  "1194": {
+    "bytes_hex": "2063616e",
+    "text": " can"
+  },
+  "1195": {
+    "bytes_hex": "48454e5259205649",
+    "text": "HENRY VI"
+  },
+  "1196": {
+    "bytes_hex": "53657276",
+    "text": "Serv"
+  },
+  "1197": {
+    "bytes_hex": "6e616d",
+    "text": "nam"
+  },
+  "1198": {
+    "bytes_hex": "72696e67",
+    "text": "ring"
+  },
+  "1199": {
+    "bytes_hex": "746f6e6775",
+    "text": "tongu"
+  },
+  "1200": {
+    "bytes_hex": "696e74",
+    "text": "int"
+  },
+  "1201": {
+    "bytes_hex": "616e697368",
+    "text": "anish"
+  },
+  "1202": {
+    "bytes_hex": "6f72726f77",
+    "text": "orrow"
+  },
+  "1203": {
+    "bytes_hex": "4752",
+    "text": "GR"
+  },
+  "1204": {
+    "bytes_hex": "48414d",
+    "text": "HAM"
+  },
+  "1205": {
+    "bytes_hex": "74616c",
+    "text": "tal"
+  },
+  "1206": {
+    "bytes_hex": "7564",
+    "text": "ud"
+  },
+  "1207": {
+    "bytes_hex": "77617920",
+    "text": "way "
+  },
+  "1208": {
+    "bytes_hex": "776179",
+    "text": "way"
+  },
+  "1209": {
+    "bytes_hex": "746865736520",
+    "text": "these "
+  },
+  "1210": {
+    "bytes_hex": "6368696c64",
+    "text": "child"
+  },
+  "1211": {
+    "bytes_hex": "20646561",
+    "text": " dea"
+  },
+  "1212": {
+    "bytes_hex": "636f6d657320",
+    "text": "comes "
+  },
+  "1213": {
+    "bytes_hex": "554348",
+    "text": "UCH"
+  },
+  "1214": {
+    "bytes_hex": "62792074686520",
+    "text": "by the "
+  },
+  "1215": {
+    "bytes_hex": "2e0a0a434f52494f4c414e55533a0a",
+    "text": ".\n\nCORIOLANUS:\n"
+  },
+  "1216": {
+    "bytes_hex": "50554c",
+    "text": "PUL"
+  },
+  "1217": {
+    "bytes_hex": "677265617420",
+    "text": "great "
+  },
+  "1218": {
+    "bytes_hex": "72792c20",
+    "text": "ry, "
+  },
+  "1219": {
+    "bytes_hex": "796f75206d",
+    "text": "you m"
+  },
+  "1220": {
+    "bytes_hex": "20616c6c20",
+    "text": " all "
+  },
+  "1221": {
+    "bytes_hex": "6f6f64",
+    "text": "ood"
+  },
+  "1222": {
+    "bytes_hex": "6c6164",
+    "text": "lad"
+  },
+  "1223": {
+    "bytes_hex": "636172",
+    "text": "car"
+  },
+  "1224": {
+    "bytes_hex": "686f6e6f7572",
+    "text": "honour"
+  },
+  "1225": {
+    "bytes_hex": "6965",
+    "text": "ie"
+  },
+  "1226": {
+    "bytes_hex": "696c65",
+    "text": "ile"
+  },
+  "1227": {
+    "bytes_hex": "733b0a",
+    "text": "s;\n"
+  },
+  "1228": {
+    "bytes_hex": "3a0a54",
+    "text": ":\nT"
+  },
+  "1229": {
+    "bytes_hex": "746f206d7920",
+    "text": "to my "
+  },
+  "1230": {
+    "bytes_hex": "6c61636b",
+    "text": "lack"
+  },
+  "1231": {
+    "bytes_hex": "3a0a41792c20",
+    "text": ":\nAy, "
+  },
+  "1232": {
+    "bytes_hex": "0a417320",
+    "text": "\nAs "
+  },
+  "1233": {
+    "bytes_hex": "4e75727365",
+    "text": "Nurse"
+  },
+  "1234": {
+    "bytes_hex": "626c6f6f",
+    "text": "bloo"
+  },
+  "1235": {
+    "bytes_hex": "653f0a0a",
+    "text": "e?\n\n"
+  },
+  "1236": {
+    "bytes_hex": "6675",
+    "text": "fu"
+  },
+  "1237": {
+    "bytes_hex": "76656e20",
+    "text": "ven "
+  },
+  "1238": {
+    "bytes_hex": "776f7264",
+    "text": "word"
+  },
+  "1239": {
+    "bytes_hex": "656c6c2c20",
+    "text": "ell, "
+  },
+  "1240": {
+    "bytes_hex": "20746f2074686520",
+    "text": " to the "
+  },
+  "1241": {
+    "bytes_hex": "6865617274",
+    "text": "heart"
+  },
+  "1242": {
+    "bytes_hex": "3b2062757420",
+    "text": "; but "
+  },
+  "1243": {
+    "bytes_hex": "4265",
+    "text": "Be"
+  },
+  "1244": {
+    "bytes_hex": "6d696e",
+    "text": "min"
+  },
+  "1245": {
+    "bytes_hex": "6d652c20",
+    "text": "me, "
+  },
+  "1246": {
+    "bytes_hex": "72656520",
+    "text": "ree "
+  },
+  "1247": {
+    "bytes_hex": "697479",
+    "text": "ity"
+  },
+  "1248": {
+    "bytes_hex": "617474",
+    "text": "att"
+  },
+  "1249": {
+    "bytes_hex": "757362",
+    "text": "usb"
+  },
+  "1250": {
+    "bytes_hex": "2c0a5768696368",
+    "text": ",\nWhich"
+  },
+  "1251": {
+    "bytes_hex": "74696d6520",
+    "text": "time "
+  },
+  "1252": {
+    "bytes_hex": "4f20",
+    "text": "O "
+  },
+  "1253": {
+    "bytes_hex": "736179",
+    "text": "say"
+  },
+  "1254": {
+    "bytes_hex": "6f7574",
+    "text": "out"
+  },
+  "1255": {
+    "bytes_hex": "2e0a0a524f4d454f3a0a",
+    "text": ".\n\nROMEO:\n"
+  }
+}
