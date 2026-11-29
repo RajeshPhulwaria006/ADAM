@@ -1,7 +1,14 @@
-# ADAM-GPT
-### Artificially Designed Autonomous Mind
+<div align="center">
+    
+<h1>ADAM-GPT</h1>
+<h2>Artificially Designed Autonomous Mind</h2>
+<p><b>Building a GPT-style language model from the ground up using PyTorch, tokenization, and a transparent training pipeline.</b></p>
 
-**Building a GPT-style language model from the ground up using PyTorch, tokenization, and a transparent training pipeline.**
+[![Hugging Face](https://img.shields.io/badge/🤗-HuggingFace-yellow)](https://huggingface.co/Rajesh15phulwaria/adam-gpt1.5M)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Dataset](https://img.shields.io/badge/Dataset-TinyShakespeare-green)](https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt)
+
+</div>
 
 ---
 
