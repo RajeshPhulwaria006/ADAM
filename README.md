@@ -94,6 +94,20 @@ flowchart TD
 ## Project Structure
 
 ```text
+├── adam-hf_repo
+│   ├── bpe_tokenizer
+│   │   ├── bpe_merges.json
+│   │   ├── bpe_tokenizer_config.json
+│   │   └── bpe_vocab.json
+│   ├── model
+│   │   ├── __init__.py
+│   │   └── model.py
+│   ├── README.md
+│   └── bpe_trained_md.pt
+├── artifacts
+│   └── report
+│       ├── tokenizer_report.pdf
+│       └── tokenizer_report.pdf:Zone.Identifier
 ├── src
 │   ├── adam
 │   │   ├── __init__.py
@@ -102,23 +116,26 @@ flowchart TD
 │   │   ├── dataset.py
 │   │   ├── tokenizer.py
 │   │   └── transformer.py
-│   ├── checkpoints/
-│   └── data
-│       ├── processed
-│       └── raw_data
-│           └── tinyshakespeare.txt
+│   ├── checkpoints
+│   ├── data
+│   │   ├── processed
+│   │   └── raw_data
+│   │       └── tinyshakespeare.txt
+│   └── scripts
+│       ├── Tinyshakespear_dataTraining.py
+│       ├── stage1_demo.py
+│       ├── stage2_demo.py
+│       ├── stage3_demo.py
+│       └── train_bpe.py
 ├── tests
 │   ├── test_stage2.py
 │   ├── test_stage3.py
 │   └── test_tokenizer.py
 ├── .gitignore
 ├── README.md
-├── Tinyshakespear_dataTraining.py
+├── bpe_train-data.py
 ├── main.ipynb
 ├── pyproject.toml
-├── stage1_demo.py
-├── stage2_demo.py
-├── stage3_demo.py
 └── uv.lock
 ```
 
