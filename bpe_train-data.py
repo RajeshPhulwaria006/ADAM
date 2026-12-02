@@ -16,7 +16,7 @@ from adam.tokenizer import BPETokenizer  # Adjust to your actual module path
 
 ROOT = Path(__file__).resolve().parent
 DEFAULT_CORPUS = ROOT / "src" / "data" / "raw_data" / "tinyshakespeare.txt"
-DEFAULT_TOKENIZER_DIR = ROOT / "artifacts" / "bpe"
+DEFAULT_TOKENIZER_DIR = ROOT / "src" / "checkpoints" / "bpe_tokenizer"
 
 
 def load_bpe_tokenizer(tokenizer_dir: Path) -> BPETokenizer:
@@ -206,7 +206,7 @@ model = TransformerLanguageModel(
     block_size=args.block_size,
     n_embd=128,
     num_heads=8,
-    num_layers=6,
+    num_layers=12,
     dropout=0.1,
 ).to(device)
 
@@ -268,7 +268,7 @@ for step in range(1, args.steps + 1):
         )
 
 # Predict the most likely next BPE token.
-prompt = "Once in a month "
+prompt = "to be or not to be "
 prompt_ids = tokenizer.encode(prompt)
 
 context = torch.tensor(
