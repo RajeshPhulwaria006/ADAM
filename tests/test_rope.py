@@ -1,104 +1,130 @@
-import torch
 import pytest
-from adam.rope import RoPE
+import torch
+
+from adam.transformer import TransformerLanguageModel
+from adam.rope import RotaryPositionalEmbedding
 
 
-@pytest.fixture
-def rope():
-    return RoPE(head_dim=8)
+def test_rope_preserves_shape():
+    rope = RotaryPositionalEmbedding(32)
+    x = torch.randn(2, 10, 32)
+
+    assert rope(x).shape == x.shape
 
 
-def test_output_shape_matches_input(rope):
-    """RoPE should change values, not tensor dimensions."""
-    x = torch.randn(2, 4, 10, 8)
+def test_rope_preserves_dtype_and_device():
+    rope = RotaryPositionalEmbedding(32)
+    x = torch.randn(2, 10, 32)
+
     y = rope(x)
-    assert y.shape == x.shape
+
+    assert y.dtype == x.dtype
+    assert y.device == x.device
 
 
-def test_output_contains_only_finite_values(rope):
-    x = torch.randn(2, 4, 10, 8)
+def test_rope_is_identity_at_position_zero():
+    rope = RotaryPositionalEmbedding(32)
+    x = torch.randn(2, 10, 32)
+
     y = rope(x)
-    assert torch.isfinite(y).all()
+
+    torch.testing.assert_close(y[:, 0, :], x[:, 0, :])
 
 
-def test_position_zero_is_identity(rope):
-    """At position 0, every rotation angle is 0, so vectors stay unchanged."""
-    x = torch.randn(2, 3, 1, 8)
-    positions = torch.tensor([0])
-    y = rope(x, positions)
-    torch.testing.assert_close(y, x, rtol=1e-5, atol=1e-6)
+def test_rope_preserves_vector_norms():
+    rope = RotaryPositionalEmbedding(32)
+    x = torch.randn(2, 10, 32)
 
-
-def test_rotation_preserves_vector_norms(rope):
-    """A pure rotation preserves each vector's L2 norm."""
-    x = torch.randn(2, 4, 10, 8)
-    y = rope(x)
     torch.testing.assert_close(
-        torch.linalg.vector_norm(y, dim=-1),
-        torch.linalg.vector_norm(x, dim=-1),
-        rtol=1e-5,
+        rope(x).norm(dim=-1),
+        x.norm(dim=-1),
         atol=1e-5,
+        rtol=1e-5,
     )
 
 
-def test_default_positions_match_explicit_positions(rope):
-    x = torch.randn(2, 4, 10, 8)
-    default_output = rope(x)
-    explicit_output = rope(x, torch.arange(x.shape[2]))
-    torch.testing.assert_close(default_output, explicit_output)
+def test_rope_rejects_odd_dimensions():
+    with pytest.raises(ValueError):
+        RotaryPositionalEmbedding(15)
 
 
-def test_batched_positions_are_supported(rope):
-    """Each batch item may have its own position IDs."""
-    x = torch.randn(2, 3, 5, 8)
-    positions = torch.tensor([
-        [0, 1, 2, 3, 4],
-        [5, 6, 7, 8, 9],
-    ])
+def test_model_forward_and_loss():
+    model = TransformerLanguageModel(
+        vocab_size=100,
+        block_size=16,
+        n_embd=32,
+        num_heads=4,
+        num_layers=2,
+        dropout=0.0,
+    )
 
-    y = rope(x, positions)
-    assert y.shape == x.shape
-    assert torch.isfinite(y).all()
+    idx = torch.randint(0, 100, (2, 12))
+    targets = torch.randint(0, 100, (2, 12))
 
-    # Verify batched execution matches processing each example separately.
-    y0 = rope(x[0:1], positions[0])
-    y1 = rope(x[1:2], positions[1])
-    torch.testing.assert_close(y[0:1], y0)
-    torch.testing.assert_close(y[1:2], y1)
+    logits, loss = model(idx, targets)
+
+    assert logits.shape == (2, 12, 100)
+    assert loss.ndim == 0
+    assert torch.isfinite(loss)
 
 
-def test_gradients_flow_to_input(rope):
-    x = torch.randn(2, 3, 5, 8, requires_grad=True)
-    y = rope(x)
-    loss = y.square().mean()
+def test_model_backward_pass():
+    model = TransformerLanguageModel(
+        vocab_size=100,
+        block_size=16,
+        n_embd=32,
+        num_heads=4,
+        num_layers=2,
+        dropout=0.0,
+    )
+
+    idx = torch.randint(0, 100, (2, 12))
+    targets = torch.randint(0, 100, (2, 12))
+
+    _, loss = model(idx, targets)
     loss.backward()
 
-    assert x.grad is not None
-    assert torch.isfinite(x.grad).all()
+    assert model.token_embedding.weight.grad is not None
+    assert model.blocks[0].attention.heads[0].query.weight.grad is not None
 
 
-@pytest.mark.parametrize("head_dim", [1, 3, 7, 9])
-def test_odd_head_dimensions_are_rejected(head_dim):
+def test_model_generation():
+    model = TransformerLanguageModel(
+        vocab_size=100,
+        block_size=8,
+        n_embd=32,
+        num_heads=4,
+        num_layers=2,
+        dropout=0.0,
+    )
+
+    idx = torch.randint(0, 100, (1, 5))
+    generated = model.generate(idx, max_new_tokens=4)
+
+    assert generated.shape == (1, 9)
+    assert torch.all(generated >= 0)
+    assert torch.all(generated < 100)
+
+
+def test_position_embedding_is_removed():
+    model = TransformerLanguageModel(
+        vocab_size=100,
+        n_embd=32,
+        num_heads=4,
+    )
+
+    assert not hasattr(model, "position_embedding")
+
+
+def test_invalid_sequence_length():
+    model = TransformerLanguageModel(
+        vocab_size=100,
+        block_size=8,
+        n_embd=32,
+        num_heads=4,
+    )
+
+    idx = torch.randint(0, 100, (1, 9))
+
     with pytest.raises(ValueError):
-        RoPE(head_dim=head_dim)
-
-
-def test_wrong_input_head_dimension_is_rejected():
-    rope = RoPE(head_dim=8)
-    x = torch.randn(2, 4, 10, 6)
-    with pytest.raises(ValueError):
-        rope(x)
-
-
-def test_wrong_number_of_position_ids_is_rejected(rope):
-    x = torch.randn(2, 4, 5, 8)
-    bad_positions = torch.arange(4)  # sequence length is 5
-    with pytest.raises(ValueError):
-        rope(x, bad_positions)
-
-
-def test_invalid_position_id_rank_is_rejected(rope):
-    x = torch.randn(2, 4, 5, 8)
-    bad_positions = torch.zeros(1, 2, 5, dtype=torch.long)
-    with pytest.raises(ValueError):
-        rope(x, bad_positions)
+        model(idx)

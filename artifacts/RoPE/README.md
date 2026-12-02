@@ -101,34 +101,7 @@ Although the rotations depend on absolute token positions, the query-key interac
 
 **Important:** This comparison describes the standard sinusoidal absolute positional encoding approach. Other positional encoding methods have different properties.
 
-## 5. Automated Testing
-
-The implementation was tested using `pytest` with **14 test cases passed**.
-
-| Test category | Validation |
-|---|---|
-| Output shape | Preserves input dimensions |
-| Numerical stability | Produces finite outputs |
-| Position-zero behavior | Rotation leaves vectors unchanged |
-| Norm preservation | Maintains vector magnitudes |
-| Default positions | Matches explicitly supplied consecutive positions |
-| Batched positions | Supports different position IDs across batch items |
-| Gradient flow | Allows gradients to propagate through the operation |
-| Invalid rotary dimensions | Rejects odd dimensions |
-| Invalid input dimensions | Rejects incompatible head dimensions |
-| Invalid position IDs | Rejects incorrect lengths and unsupported ranks |
-
-Run the tests with:
-
-```bash
-uv run -m pytest -v tests/test_rope.py
-```
-
-**Test result:** `14 passed`
-
-These tests validate core mathematical properties, tensor handling, gradient propagation, and input validation. They do not establish speed improvements or superior language-model performance.
-
-## 6. Research Reference
+## 5. Research Reference
 
 **Su, J., Lu, Y., Pan, S., Murtadha, A., Wen, B., & Liu, Y. (2021).**
 
@@ -140,7 +113,7 @@ These tests validate core mathematical properties, tensor handling, gradient pro
 
 The paper introduces RoPE as a way to encode absolute positions through rotations while incorporating relative positional dependencies into self-attention.
 
-## 7. Conclusion
+## 6. Conclusion
 
 This project provides a standalone implementation of the core RoPE mechanism and a reproducible set of automated correctness tests.
 
