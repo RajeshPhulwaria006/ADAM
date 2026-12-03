@@ -15,7 +15,7 @@
 **ADAM-GPT** is a from-scratch, PyTorch-based GPT-style language model for exploring Transformer architecture and autoregressive text generation.
 
 - **Architecture:** Decoder-only Transformer with causal multi-head self-attention, positional embeddings, feed-forward networks, residual connections, and LayerNorm.
-- **Model Parameters:** 1.134M parameters · 2 Transformer layers · 4 attention heads · 64 embedding dimensions.
+- **Model Parameters:** 2.70M parameters · 12 Transformer layers · 8 attention heads · 128 embedding dimensions.
 - **Training Configuration:** Tiny Shakespeare corpus · Word-and-punctuation tokenization · Context length: 32 tokens · Dropout: 0.1.
 - **Training & Generation:** AdamW optimizer, cross-entropy loss, gradient clipping, train/validation split, and autoregressive next-token prediction.
 
@@ -76,7 +76,7 @@ flowchart TD
     E --> F["Train / Validation Split"]
     F --> G["Batch Generation"]
     G --> H["Token Embeddings"]
-    H --> I["Positional Embeddings"]
+    H --> I["Rotary Positional Embeddings"]
     I --> J["Transformer Decoder Blocks"]
     J --> K["Language Modeling Head"]
     K --> L["Next-Token Logits"]
@@ -101,49 +101,55 @@ flowchart TD
 ## Project Structure
 
 ```text
-├── adam-hf_repo
-│   ├── bpe_tokenizer
-│   │   ├── bpe_merges.json
-│   │   ├── bpe_tokenizer_config.json
-│   │   └── bpe_vocab.json
-│   ├── model
-│   │   ├── __init__.py
-│   │   └── model.py
-│   ├── README.md
-│   └── bpe_trained_md.pt
-├── artifacts
-│   └── report
-│       ├── tokenizer_report.pdf
-│       └── tokenizer_report.pdf:Zone.Identifier
-├── src
-│   ├── adam
-│   │   ├── __init__.py
-│   │   ├── batching.py
-│   │   ├── bigram.py
-│   │   ├── dataset.py
-│   │   ├── tokenizer.py
-│   │   └── transformer.py
-│   ├── checkpoints
-│   ├── data
-│   │   ├── processed
-│   │   └── raw_data
-│   │       └── tinyshakespeare.txt
-│   └── scripts
-│       ├── Tinyshakespear_dataTraining.py
-│       ├── stage1_demo.py
-│       ├── stage2_demo.py
-│       ├── stage3_demo.py
-│       └── train_bpe.py
-├── tests
-│   ├── test_stage2.py
-│   ├── test_stage3.py
-│   └── test_tokenizer.py
-├── .gitignore
-├── README.md
-├── bpe_train-data.py
-├── main.ipynb
-├── pyproject.toml
-└── uv.lock
+├── 📁 adam-hf_repo
+│   ├── 📁 bpe_tokenizer
+│   │   ├── ⚙️ bpe_merges.json
+│   │   ├── ⚙️ bpe_tokenizer_config.json
+│   │   └── ⚙️ bpe_vocab.json
+│   ├── 📁 model
+│   │   ├── 🐍 __init__.py
+│   │   └── 🐍 model.py
+│   ├── 📝 README.md
+│   ├── 📄 bpe_trained_md-v2.pt
+│   ├── 📄 bpe_trained_md.pt
+│   └── 🐍 inference.py
+├── 📁 artifacts
+│   ├── 📁 RoPE
+│   │   ├── 📝 README.md
+│   │   └── 🐍 rope.py
+│   └── 📁 report
+│       └── 📕 tokenizer_report.pdf
+├── 📁 src
+│   ├── 📁 adam
+│   │   ├── 🐍 __init__.py
+│   │   ├── 🐍 batching.py
+│   │   ├── 🐍 bigram.py
+│   │   ├── 🐍 dataset.py
+│   │   ├── 🐍 rope.py
+│   │   ├── 🐍 tokenizer.py
+│   │   └── 🐍 transformer.py
+│   ├── 📁 checkpoints
+│   ├── 📁 data
+│   │   ├── 📁 processed
+│   │   └── 📁 raw_data
+│   │       └── 📄 tinyshakespeare.txt
+│   └── 📁 scripts
+│       ├── 🐍 Tinyshakespear_dataTraining.py
+│       ├── 🐍 stage1_demo.py
+│       ├── 🐍 stage2_demo.py
+│       ├── 🐍 stage3_demo.py
+│       └── 🐍 train_bpe.py
+├── 📁 tests
+│   ├── 🐍 test_rope.py
+│   ├── 🐍 test_stage2.py
+│   ├── 🐍 test_stage3.py
+│   └── 🐍 test_tokenizer.py
+├── ⚙️ .gitignore
+├── 📝 README.md
+├── 🐍 bpe_train-data.py
+├── 📄 main.ipynb
+├── ⚙️ pyproject.toml
+└── 📄 uv.lock
 ```
 
 ## Implementation Pipeline
@@ -311,6 +317,10 @@ ADAM-GPT's architecture and implementation are informed by the following foundat
 4. **Layer Normalization (2016)** — Ba, Kiros, and Hinton.  
    Provides the theoretical foundation for LayerNorm, used in Transformer blocks.  
    [Read paper](https://arxiv.org/abs/1607.06450)
+
+5. **RoFormer: Enhanced Transformer with Rotary Position Embedding(2024)** — Su, J., et al.
+   ADAM includes an experimental implementation of Rotary Positional Embedding (RoPE), a positional encoding technique that incorporates token-position information by rotating query and key representations in self-attention.
+   [Read paper](https://arxiv.org/abs/2104.09864)
 
 ### Implementation Note
 
