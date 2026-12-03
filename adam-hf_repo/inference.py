@@ -8,7 +8,7 @@ from model import TransformerLanguageModel
 
 # Paths relative to this script
 ROOT = Path(__file__).resolve().parent
-MODEL_PATH = ROOT / "bpe_trained_md.pt"
+MODEL_PATH = ROOT / "bpe_trained_md-v2.pt"
 TOKENIZER_DIR = ROOT / "bpe_tokenizer"
 
 

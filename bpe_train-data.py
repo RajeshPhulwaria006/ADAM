@@ -219,10 +219,7 @@ print(f"Validation tokens: {val_ids.numel():,}")
 print(f"BPE vocabulary: {vocab_size:,}")
 print(f"BPE merges: {len(tokenizer.merges):,}")
 print(f"Context length: {args.block_size}")
-print(
-    f"Parameters: "
-    f"{sum(p.numel() for p in model.parameters()):,}"
-)
+print(f"Parameters: {sum(p.numel() for p in model.parameters()):,}")
 
 print("\nTraining next-token prediction...")
 model.train()
@@ -300,8 +297,11 @@ print(f"Sample continuation: {generated_text!r}")
 # Save model and tokenizer artifacts.
 checkpoint_dir = ROOT / "src" / "checkpoints"
 checkpoint_dir.mkdir(parents=True, exist_ok=True)
+model_dir = ROOT / "adam-hf_repo"
+model_dir.mkdir(parents=True, exist_ok=True)
 
 tokenizer_dir = checkpoint_dir / "bpe_tokenizer"
+model_tokenizer_dir = model_dir / "bpe_tokenizer"
 
 tokenizer_config = {
     "num_merges_requested": args.num_merges,
@@ -312,7 +312,9 @@ tokenizer_config = {
 tokenizer.save(tokenizer_dir, tokenizer_config)
 
 checkpoint_path = checkpoint_dir / "bpe_trained_md.pt"
+model_path = model_dir / "bpe_trained_md-v2.pt"
 
+# model save in checkpoints
 torch.save(
     {
         "model_state_dict": model.state_dict(),
@@ -321,7 +323,7 @@ torch.save(
             "block_size": args.block_size,
             "n_embd": 128,
             "num_heads": 8,
-            "num_layers": 6,
+            "num_layers": 12,
             "dropout": 0.1,
             "tokenizer_type": "custom_byte_level_bpe",
             "tokenizer_dir": str(tokenizer_dir),
@@ -329,7 +331,24 @@ torch.save(
     },
     checkpoint_path,
 )
+# model save in hf repo
+torch.save(
+    {
+        "model_state_dict": model.state_dict(),
+        "config": {
+            "vocab_size": vocab_size,
+            "block_size": args.block_size,
+            "n_embd": 128,
+            "num_heads": 8,
+            "num_layers": 12,
+            "dropout": 0.1,
+            "tokenizer_type": "custom_byte_level_bpe",
+            "tokenizer_dir": str(model_tokenizer_dir),
+        },
+    },
+    model_path,
+)
 
 print(f"\nTokenizer artifacts: {tokenizer_dir.relative_to(ROOT)}")
 print(f"Model checkpoint: {checkpoint_path.relative_to(ROOT)}")
-print("\nNote: the model predicts BPE token IDs, not character IDs.")
+print(f"HF Model: {model_path.relative_to(ROOT)}")
