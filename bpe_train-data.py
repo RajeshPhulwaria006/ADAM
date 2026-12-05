@@ -15,7 +15,7 @@ from adam.tokenizer import BPETokenizer  # Adjust to your actual module path
 
 
 ROOT = Path(__file__).resolve().parent
-DEFAULT_CORPUS = ROOT / "src" / "data" / "raw_data" / "tinyshakespeare.txt"
+DEFAULT_CORPUS = ROOT / "src" / "data" / "raw_data" / "train.txt"
 DEFAULT_TOKENIZER_DIR = ROOT / "src" / "checkpoints" / "bpe_tokenizer"
 
 
@@ -154,7 +154,7 @@ parser.add_argument("--corpus", type=Path, default=DEFAULT_CORPUS)
 parser.add_argument("--steps", type=int, default=500)
 parser.add_argument("--batch-size", type=int, default=8)
 parser.add_argument("--block-size", type=int, default=32)
-parser.add_argument("--num-merges", type=int, default=1000)
+parser.add_argument("--num-merges", type=int, default=3000)
 parser.add_argument("--min-frequency", type=int, default=2)
 parser.add_argument("--eval-interval", type=int, default=50)
 parser.add_argument(
